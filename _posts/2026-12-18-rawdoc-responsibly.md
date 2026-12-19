@@ -165,8 +165,12 @@ When a team (or an individual) jamming on the living branch decides their doc is
 
 <ul class="checklist">
   <li>Who owns which part of the execution.</li>
-  <li>When the feature(s) will be ready and in what form, and if things change, how that will be represented.</li>
-</ul>
+  <li>When the feature(s) will be ready and in what form.
+    <ul class="checklist">
+      <li>If things change, how that will be represented.</li>
+    </ul>
+  </li>
+</ul><!-- /checklist -->
 
 Once a doc is checked into the wordbase, there should be enough information to generate and assign tickets for the features it specifies.
 
@@ -251,3 +255,105 @@ Of course, there is a time and place for documents meant for thinking through bl
 Finally, this is no holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. It is simply much easier these days to generate a new doc than to read or review a colleague's. And when we spend all day talking to AI—something that speaks directly to us—it's easy to lose the capacity to listen to others.
 
 Opening to others and their proposals requires changing the social infrastructure around how we write. One way to do that? Supporting living wordbases and rawdoccing responsibly.
+
+<figure class="post-figure">
+  <svg viewBox="0 0 560 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3: The full living wordbase ecosystem—an isolated wordbase for blue-sky ideas sits alongside the main flow from living branch to read request (with checklist and assigned review) to wordbase, which generates tickets into the codebase and receives execution updates back.">
+    <defs>
+      <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#111111" />
+      </marker>
+      <marker id="arrow3-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+        <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#666666" />
+      </marker>
+    </defs>
+
+    <!-- ROW 1: living branch -> read request -> wordbase -->
+    <!-- Wild leafy living branch centered at (86, 38) -->
+    <g stroke="#111111" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 86 58 C 86 46, 85 38, 83 24" />
+      <path d="M 85 46 C 75 42, 67 34, 59 26" />
+      <path d="M 85 40 C 95 36, 105 30, 113 22" />
+      <path d="M 73 38 C 71 30, 73 22, 75 16" />
+      <path d="M 97 34 C 103 28, 105 20, 103 14" />
+      <path d="M 86 51 C 95 50, 104 47, 111 42" />
+      <path d="M 59 26 C 53 24, 52 18, 58 18 C 62 18, 62 23, 59 26 Z" fill="#ffe6ef" />
+      <path d="M 75 16 C 70 12, 73 7, 78 10 C 81 12, 79 16, 75 16 Z" fill="#ffe6ef" />
+      <path d="M 83 24 C 79 18, 85 13, 88 18 C 90 21, 86 24, 83 24 Z" fill="#ffe6ef" />
+      <path d="M 103 14 C 101 8, 108 8, 109 13 C 109 16, 105 16, 103 14 Z" fill="#ffe6ef" />
+      <path d="M 113 22 C 117 17, 123 20, 119 25 C 117 27, 114 25, 113 22 Z" fill="#ffe6ef" />
+      <path d="M 111 42 C 116 39, 120 43, 116 46 C 113 47, 111 45, 111 42 Z" fill="#ffe6ef" />
+    </g>
+    <text x="86" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
+    <text x="86" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">(team jam)</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <text x="178" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">checklist</text>
+    <line x1="142" y1="42" x2="216" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+
+    <!-- Read request doc icon centered at (262, 37) -->
+    <g stroke="#111111" stroke-width="1.3" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 244 16 L 270 16 L 280 26 L 280 58 L 244 58 Z" />
+      <path d="M 270 16 L 270 26 L 280 26" fill="none" />
+      <line x1="250" y1="30" x2="267" y2="30" stroke-width="1.1" />
+      <line x1="250" y1="37" x2="274" y2="37" stroke-width="1.1" />
+      <line x1="250" y1="44" x2="274" y2="44" stroke-width="1.1" />
+      <line x1="250" y1="51" x2="265" y2="51" stroke-width="1.1" />
+    </g>
+    <text x="262" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">read request</text>
+    <text x="262" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">(assigned review)</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <text x="350" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">✓ sign-off</text>
+    <line x1="306" y1="42" x2="394" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+
+    <!-- Wordbase stacked folders centered at (448, 40) -->
+    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 416 26 L 428 26 L 432 30 L 458 30 L 458 50 L 416 50 Z" />
+      <rect x="424" y="18" width="24" height="16" />
+      <line x1="428" y1="23" x2="443" y2="23" stroke-width="0.9" />
+      <path d="M 426 30 L 440 30 L 444 34 L 476 34 L 476 58 L 426 58 Z" />
+      <rect x="432" y="20" width="22" height="18" transform="rotate(-5 443 29)" />
+      <line x1="436" y1="25" x2="449" y2="24" stroke-width="0.9" />
+      <line x1="437" y1="29" x2="450" y2="28" stroke-width="0.9" />
+      <rect x="448" y="19" width="22" height="19" transform="rotate(4 459 28)" />
+      <line x1="452" y1="24" x2="466" y2="25" stroke-width="0.9" />
+      <line x1="452" y1="28" x2="464" y2="29" stroke-width="0.9" />
+      <path d="M 424 36 L 478 36 L 475 58 L 427 58 Z" />
+    </g>
+    <text x="448" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000">wordbase</text>
+
+    <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
+    <!-- Down arrow: tickets -->
+    <line x1="434" y1="84" x2="434" y2="162" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+    <text x="424" y="122" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
+    <text x="424" y="135" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
+
+    <!-- Up dashed arrow: execution updates -->
+    <line x1="464" y1="164" x2="464" y2="86" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+    <text x="474" y="122" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">updates</text>
+    <text x="474" y="135" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">(if plans shift)</text>
+
+    <!-- ROW 2 RIGHT: codebase cylinder centered at (448, 192) -->
+    <g stroke="#444444" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 420 178 L 420 205 C 420 210 476 210 476 205 L 476 178" />
+      <ellipse cx="448" cy="178" rx="28" ry="7.5" />
+    </g>
+    <text x="448" y="199" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#333333">&lt;/&gt;</text>
+    <text x="448" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#222222">codebase</text>
+
+    <!-- ROW 2 LEFT: isolated wordbase (blue-sky ideas) -->
+    <rect x="20" y="152" width="160" height="86" fill="none" stroke="#888888" stroke-width="1" stroke-dasharray="4,3" />
+    <g stroke="#555555" stroke-width="1.1" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 78 172 L 90 172 L 94 176 L 122 176 L 122 198 L 78 198 Z" />
+      <rect x="88" y="164" width="22" height="14" transform="rotate(-4 99 171)" />
+      <path d="M 76 178 L 124 178 L 121 198 L 79 198 Z" />
+    </g>
+    <text x="100" y="214" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#333333">isolated wordbase</text>
+    <text x="100" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#666666">(blue-sky ideas)</text>
+
+    <!-- Subtle dashed arrow from isolated wordbase up to living branch -->
+    <line x1="86" y1="152" x2="86" y2="96" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+    <text x="94" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
+  </svg>
+  <figcaption><b>Figure 3:</b> The full living wordbase ecosystem—connecting team jamming, reviewed read requests, tickets, and code, while leaving space for blue-sky ideas in an isolated wordbase.</figcaption>
+</figure>
