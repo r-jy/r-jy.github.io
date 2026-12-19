@@ -13,7 +13,11 @@ title: blog
   <tr class="bibline">
     <td class="post-date-col">{{ post.date | date: "%b %d, %Y" }}</td>
     <td>
+      {% if post.external_url %}
+      <a href="{{ post.external_url }}"><span class="bibtitle">{{ post.title }}</span></a>{% if post.venue %} <span class="award-tag">— {{ post.venue }}</span>{% endif %}
+      {% else %}
       <a href="{{ post.url | relative_url }}"><span class="bibtitle">{{ post.title }}</span></a>
+      {% endif %}
       {% if post.summary %}
       <div class="post-excerpt">{{ post.summary }}</div>
       {% endif %}
