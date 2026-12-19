@@ -157,9 +157,7 @@ Whereas code changes start on a local branch, the documents that get "checked in
 
 By **living** branch, I mean a shared set of rough draft documents that people think together, or **jam**, in. The doc that eventually gets "checked in" might comprise a lot of "commits" by various team members, a result of joyful jamming.
 
-I do research in tech policy and law, and my absolute favorite part of doing research is when my co-authors and I are jamming on the keyboard together in real time—mutually suggesting edits and adding thoughts onto a document as we go.
-
-The final paper comes out of a process where we situate our thoughts in light of each other's. Valuing this process—which often looks like a lot of bullet points, suggested edits, and semi-complete sentences—over polish helps maintain executional honesty.
+I do research in tech policy and law, and my absolute favorite part of doing research is when my co-authors and I are jamming on the keyboard together in real time—mutually suggesting edits and adding thoughts onto a document as we go. The final paper comes out of a process where we situate our thoughts in light of each other's. Valuing this process—which often looks like a lot of bullet points, suggested edits, and semi-complete sentences—over polish helps maintain executional honesty.
 
 ## checking in the doc
 
