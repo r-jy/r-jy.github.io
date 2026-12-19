@@ -48,7 +48,7 @@ Whereas code changes start on a local branch, the documents that get "checked in
     <!-- Vertical dashed parallel lines -->
     <line x1="175" y1="92" x2="175" y2="140" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
     <line x1="383" y1="92" x2="383" y2="140" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
-    <line x1="588" y1="80" x2="588" y2="132" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
+    <line x1="588" y1="92" x2="588" y2="140" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
 
     <!-- Middle parallel labels -->
     <rect x="130" y="106" width="90" height="16" fill="#ffe6ef" />
@@ -57,8 +57,8 @@ Whereas code changes start on a local branch, the documents that get "checked in
     <rect x="333" y="106" width="100" height="16" fill="#ffe6ef" />
     <text x="383" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">assigned review</text>
 
-    <rect x="551" y="98" width="74" height="16" fill="#ffe6ef" />
-    <text x="588" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">check in</text>
+    <rect x="551" y="106" width="74" height="16" fill="#ffe6ef" />
+    <text x="588" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">check in</text>
 
     <!-- TOP ROW: WORDBASE -->
     <!-- Wild leafy living branch icon centered around (175, 36) -->
@@ -95,11 +95,23 @@ Whereas code changes start on a local branch, the documents that get "checked in
     <text x="383" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">read request</text>
     <text x="383" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated doc change)</text>
 
-    <line x1="436" y1="42" x2="518" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
+    <line x1="436" y1="42" x2="538" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
 
-    <!-- Wordbase cloud -->
-    <path d="M 544 72 L 626 72 C 643 72 654 63 654 51 C 654 40 645 32 633 31 C 629 18 616 11 600 13 C 590 6 573 7 564 17 C 549 16 536 25 536 38 C 525 41 520 49 522 59 C 524 67 533 72 544 72 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" />
-    <text x="588" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#000000">wordbase</text>
+    <!-- Open book icon for wordbase centered around (588, 36) -->
+    <g stroke="#111111" stroke-width="1.3" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+      <!-- left page -->
+      <path d="M 588 22 C 578 16, 562 16, 552 20 L 552 52 C 562 48, 578 48, 588 54 Z" />
+      <!-- right page -->
+      <path d="M 588 22 C 598 16, 614 16, 624 20 L 624 52 C 614 48, 598 48, 588 54 Z" />
+      <!-- tiny text lines -->
+      <line x1="558" y1="28" x2="581" y2="29" stroke-width="0.9" />
+      <line x1="558" y1="35" x2="581" y2="36" stroke-width="0.9" />
+      <line x1="558" y1="42" x2="576" y2="43" stroke-width="0.9" />
+      <line x1="595" y1="29" x2="618" y2="28" stroke-width="0.9" />
+      <line x1="595" y1="36" x2="618" y2="35" stroke-width="0.9" />
+      <line x1="595" y1="43" x2="613" y2="42" stroke-width="0.9" />
+    </g>
+    <text x="588" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#000000">wordbase</text>
 
     <!-- BOTTOM ROW: CODEBASE -->
     <!-- Git branch icon for local branch centered around (175, 166) -->
@@ -135,11 +147,15 @@ Whereas code changes start on a local branch, the documents that get "checked in
     <text x="383" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#222222">pull request</text>
     <text x="383" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated code diff)</text>
 
-    <line x1="436" y1="168" x2="518" y2="168" stroke="#444444" stroke-width="1.1" marker-end="url(#arrow)" />
+    <line x1="436" y1="168" x2="546" y2="168" stroke="#444444" stroke-width="1.1" marker-end="url(#arrow)" />
 
-    <!-- Codebase cloud -->
-    <path d="M 544 196 L 626 196 C 643 196 654 187 654 175 C 654 164 645 156 633 155 C 629 142 616 135 600 137 C 590 130 573 131 564 141 C 549 140 536 149 536 162 C 525 165 520 173 522 183 C 524 191 533 196 544 196 Z" fill="#ffe6ef" stroke="#444444" stroke-width="1.3" stroke-linejoin="round" />
-    <text x="588" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">codebase</text>
+    <!-- Repository cylinder icon for codebase centered around (588, 166) -->
+    <g stroke="#444444" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 560 152 L 560 179 C 560 184 616 184 616 179 L 616 152" />
+      <ellipse cx="588" cy="152" rx="28" ry="7.5" />
+    </g>
+    <text x="588" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#333333">&lt;/&gt;</text>
+    <text x="588" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">codebase</text>
   </svg>
   <figcaption><b>Figure 1:</b> Parallel workflow between a living wordbase and a codebase.</figcaption>
 </figure>
@@ -199,9 +215,18 @@ When a team (or an individual) jamming on the living branch decides a feature is
     <line x1="388" y1="82" x2="500" y2="82" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow2)" />
     <text x="444" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">accepted</text>
 
-    <!-- Wordbase cloud -->
-    <path d="M 526 102 L 594 102 C 609 102 618 93 618 82 C 618 72 610 64 599 63 C 596 51 584 44 570 46 C 562 39 547 40 540 49 C 527 48 516 57 516 69 C 507 72 503 80 505 89 C 507 97 515 102 526 102 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" />
-    <text x="561" y="83" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#000000">wordbase</text>
+    <!-- Open book icon for wordbase -->
+    <g stroke="#111111" stroke-width="1.3" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 556 64 C 546 58, 530 58, 520 62 L 520 94 C 530 90, 546 90, 556 96 Z" />
+      <path d="M 556 64 C 566 58, 582 58, 592 62 L 592 94 C 582 90, 566 90, 556 96 Z" />
+      <line x1="526" y1="70" x2="549" y2="71" stroke-width="0.9" />
+      <line x1="526" y1="77" x2="549" y2="78" stroke-width="0.9" />
+      <line x1="526" y1="84" x2="544" y2="85" stroke-width="0.9" />
+      <line x1="563" y1="71" x2="586" y2="70" stroke-width="0.9" />
+      <line x1="563" y1="78" x2="586" y2="77" stroke-width="0.9" />
+      <line x1="563" y1="85" x2="581" y2="84" stroke-width="0.9" />
+    </g>
+    <text x="556" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000">wordbase</text>
 
     <!-- Subtle footer note inside diagram -->
     <text x="206" y="158" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#666666">tracked &amp; assigned in tooling</text>
