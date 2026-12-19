@@ -401,5 +401,5 @@ Opening to others and their proposals requires changing the social infrastructur
     <path d="M 292 98 C 292 142, 168 142, 118 98" fill="none" stroke="#555555" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
     <text x="215" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">reciprocity + recognized review</text>
   </svg>
-  <figcaption><b>Figure 3:</b> The full living wordbase ecosystem—connecting people jamming, reviewed read requests, tickets, and code, with countervailing incentives that reward collaboration over doc sprawl.</figcaption>
+  <figcaption><b>Figure 3:</b> People jamming, reviewed read requests, tickets, and code, with countervailing incentives that reward collaboration over doc sprawl.</figcaption>
 </figure>
