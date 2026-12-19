@@ -420,23 +420,25 @@ Opening to others and their proposals requires changing the social infrastructur
       <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
       <line x1="434" y1="85" x2="434" y2="162" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
       <text x="424" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
-      <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
+      <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(AI-assisted, owned)</text>
 
       <line x1="464" y1="164" x2="464" y2="87" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
       <text x="474" y="121" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">updates</text>
       <text x="474" y="134" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">(if plans shift)</text>
 
-      <!-- Codebase cylinder -->
+      <!-- Codebase cylinder + user testing stick figure -->
       <g stroke="#444444" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 420 178 L 420 205 C 420 210 476 210 476 205 L 476 178" />
         <ellipse cx="448" cy="178" rx="28" ry="7.5" />
       </g>
       <text x="448" y="199" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#333333">&lt;/&gt;</text>
+      <use href="#mini-person" transform="translate(498, 196)" />
       <text x="448" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#222222">codebase</text>
+      <text x="498" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(UAT)</text>
 
       <!-- Blue-sky sandbox -->
       <rect x="10" y="152" width="184" height="90" fill="none" stroke="#888888" stroke-width="1" stroke-dasharray="4,3" />
-      <text x="102" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox</text>
+      <text x="102" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox (+ AI)</text>
       <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
         <path d="M 28 182 L 38 182 L 41 185 L 62 185 L 62 204 L 28 204 Z" />
         <rect x="35" y="175" width="18" height="12" transform="rotate(-4 44 181)" />
@@ -460,9 +462,9 @@ Opening to others and their proposals requires changing the social infrastructur
       <line x1="65" y1="152" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
       <text x="72" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
 
-      <!-- Clean orthogonal bottom feedback arrow: codebase -> blue-sky sandbox -->
+      <!-- Clean orthogonal bottom feedback arrow: codebase + UAT -> blue-sky sandbox -->
       <line x1="414" y1="194" x2="198" y2="194" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-      <text x="306" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">lessons &amp; next ideas</text>
+      <text x="306" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">user testing &amp; next ideas</text>
     </g>
   </svg>
   <figcaption><b>Figure 3:</b> Status quo doc sprawl (top) versus the living wordbase ecosystem (bottom), where people jam, review read requests, and connect docs to tickets and code.</figcaption>
