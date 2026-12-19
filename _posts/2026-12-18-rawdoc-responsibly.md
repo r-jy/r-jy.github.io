@@ -229,8 +229,8 @@ This dampens team spirit all around.
       <text x="72" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
 
       <!-- Clean orthogonal bottom feedback arrow: codebase -> blue-sky sandbox AND living branch -->
-      <line x1="414" y1="194" x2="198" y2="194" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-      <path d="M 218 194 L 218 114 L 106 114 L 106 96" fill="none" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+      <line x1="414" y1="194" x2="198" y2="194" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+      <path d="M 218 194 L 218 114 L 106 114 L 106 96" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
       <use href="#mini-person" transform="translate(314, 174) scale(0.85)" />
       <text x="314" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">user testing / UAT</text>
       <text x="314" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">&amp; next ideas</text>
