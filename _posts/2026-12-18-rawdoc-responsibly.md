@@ -161,7 +161,7 @@ I do research in tech policy and law, and my absolute favorite part of doing res
 
 ## checking in the doc
 
-When a team (or an individual) jamming on the living branch decides a feature is ready to be "checked in" to the wordbase, the written feature would need sign-off on execution responsibility. This includes:
+When a team (or an individual) jamming on the living branch decides their doc is ready to be "checked in" to the wordbase, there are a few items on the checklist before a read request can be submitted:
 
 - When the feature will be ready and in what form.
 - How (inevitable) changes during technical execution will be reflected.
