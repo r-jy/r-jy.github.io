@@ -5,7 +5,7 @@ date: 2026-12-18
 summary: "Design doc graveyards, read requests, and borrowing the social contract of codebases for team writing."
 ---
 
-It's no secret that, along with an explosion in the amount of code generated, there is also an explosion in the number of engineering design docs.
+It's no secret that, along with an explosion in the amount of code generated, there is also an explosion in the generation of engineering design docs.
 
 Worse, many teams deal with a graveyard of design docs that are hard to track and were never executed on. People think they've come up with new ideas and projects for the team (and are excited by them!), only to find they were already articulated in a design doc lying dormant in a graveyard somewhere.
 
@@ -142,7 +142,7 @@ This dampens team spirit all around.
         <path d="M 54 48 Q 65 52 76 48" />
       </g>
       <text x="65" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
-      <text x="65" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(people jamming)</text>
+      <text x="65" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(jamming)</text>
 
       <line x1="120" y1="42" x2="154" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
 
