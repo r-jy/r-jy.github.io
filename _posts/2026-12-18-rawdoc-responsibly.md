@@ -235,7 +235,7 @@ Once a doc is checked into the wordbase, there should be enough information to g
   <figcaption><b>Figure 2:</b> The read-request loop between an authoring team and an assigned reviewer.</figcaption>
 </figure>
 
-Someone working on a different feature—or a feature that the proposed change could touch—would be responsible for reviewing the document. That reviewer has a slightly greater incentive to respond to it because:
+Someone working on a different feature—or a feature that the proposed change could touch—would be responsible for reviewing the document. That reviewer has some incentive to respond to it because:
 
 - It came from the authors' jam, and the authoring team is expected to actually execute on it.
 - The words in a read request are isolated changes to the design, situated in the context of their own features.
