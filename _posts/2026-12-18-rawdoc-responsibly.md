@@ -187,15 +187,13 @@ This dampens team spirit all around.
       <text x="474" y="121" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">updates</text>
       <text x="474" y="134" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">(if plans shift)</text>
 
-      <!-- Codebase cylinder + user testing stick figure -->
+      <!-- Codebase cylinder -->
       <g stroke="#444444" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 420 178 L 420 205 C 420 210 476 210 476 205 L 476 178" />
         <ellipse cx="448" cy="178" rx="28" ry="7.5" />
       </g>
       <text x="448" y="199" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#333333">&lt;/&gt;</text>
-      <use href="#mini-person" transform="translate(498, 196)" />
       <text x="448" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#222222">codebase</text>
-      <text x="498" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(UAT)</text>
 
       <!-- Blue-sky sandbox -->
       <rect x="10" y="152" width="184" height="90" fill="none" stroke="#888888" stroke-width="1" stroke-dasharray="4,3" />
@@ -223,9 +221,12 @@ This dampens team spirit all around.
       <line x1="65" y1="152" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
       <text x="72" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
 
-      <!-- Clean orthogonal bottom feedback arrow: codebase + UAT -> blue-sky sandbox -->
+      <!-- Clean orthogonal bottom feedback arrow: codebase -> blue-sky sandbox AND living branch -->
       <line x1="414" y1="194" x2="198" y2="194" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-      <text x="306" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">user testing &amp; next ideas</text>
+      <path d="M 218 194 L 218 114 L 106 114 L 106 96" fill="none" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+      <use href="#mini-person" transform="translate(314, 174) scale(0.85)" />
+      <text x="314" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">user testing / UAT</text>
+      <text x="314" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">&amp; next ideas</text>
     </g>
   </svg>
   <figcaption><b>Figure 1:</b> Status quo doc sprawl (top) versus the living wordbase ecosystem (bottom), where people jam, review read requests, and connect docs to tickets and code.</figcaption>
