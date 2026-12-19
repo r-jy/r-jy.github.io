@@ -247,4 +247,4 @@ Of course, there is a time and place for documents meant for thinking through bl
 
 ## mutually assured graveyard-ification
 
-Finally, this is no holier-than-thou moment. I have definitely sent my fair share of one-shot AI-generated design docs—it's hard to resist when the norm is already mutually assured graveyard-ification. ;)
+Finally, this is no holier-than-thou moment. I have definitely sent my fair share of one-shot AI-generated design docs. It's hard to resist when the norm is already mutually assured graveyard-ification.
