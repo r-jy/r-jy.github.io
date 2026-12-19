@@ -97,19 +97,24 @@ Whereas code changes start on a local branch, the documents that get "checked in
 
     <line x1="436" y1="42" x2="538" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
 
-    <!-- Open book icon for wordbase centered around (588, 36) -->
-    <g stroke="#111111" stroke-width="1.3" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
-      <!-- left page -->
-      <path d="M 588 22 C 578 16, 562 16, 552 20 L 552 52 C 562 48, 578 48, 588 54 Z" />
-      <!-- right page -->
-      <path d="M 588 22 C 598 16, 614 16, 624 20 L 624 52 C 614 48, 598 48, 588 54 Z" />
-      <!-- tiny text lines -->
-      <line x1="558" y1="28" x2="581" y2="29" stroke-width="0.9" />
-      <line x1="558" y1="35" x2="581" y2="36" stroke-width="0.9" />
-      <line x1="558" y1="42" x2="576" y2="43" stroke-width="0.9" />
-      <line x1="595" y1="29" x2="618" y2="28" stroke-width="0.9" />
-      <line x1="595" y1="36" x2="618" y2="35" stroke-width="0.9" />
-      <line x1="595" y1="43" x2="613" y2="42" stroke-width="0.9" />
+    <!-- Stacked folders with papers peeking out for wordbase centered around (588, 38) -->
+    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+      <!-- back folder -->
+      <path d="M 556 24 L 568 24 L 572 28 L 598 28 L 598 48 L 556 48 Z" />
+      <!-- paper sticking out of back folder -->
+      <rect x="564" y="16" width="24" height="16" />
+      <line x1="568" y1="21" x2="583" y2="21" stroke-width="0.9" />
+      <!-- front folder back -->
+      <path d="M 566 28 L 580 28 L 584 32 L 616 32 L 616 56 L 566 56 Z" />
+      <!-- papers peeking out of front folder -->
+      <rect x="572" y="18" width="22" height="18" transform="rotate(-5 583 27)" />
+      <line x1="576" y1="23" x2="589" y2="22" stroke-width="0.9" />
+      <line x1="577" y1="27" x2="590" y2="26" stroke-width="0.9" />
+      <rect x="588" y="17" width="22" height="19" transform="rotate(4 599 26)" />
+      <line x1="592" y1="22" x2="606" y2="23" stroke-width="0.9" />
+      <line x1="592" y1="26" x2="604" y2="27" stroke-width="0.9" />
+      <!-- front folder pocket -->
+      <path d="M 564 34 L 618 34 L 615 56 L 567 56 Z" />
     </g>
     <text x="588" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#000000">wordbase</text>
 
@@ -215,16 +220,19 @@ When a team (or an individual) jamming on the living branch decides a feature is
     <line x1="388" y1="82" x2="500" y2="82" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow2)" />
     <text x="444" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">accepted</text>
 
-    <!-- Open book icon for wordbase -->
-    <g stroke="#111111" stroke-width="1.3" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M 556 64 C 546 58, 530 58, 520 62 L 520 94 C 530 90, 546 90, 556 96 Z" />
-      <path d="M 556 64 C 566 58, 582 58, 592 62 L 592 94 C 582 90, 566 90, 556 96 Z" />
-      <line x1="526" y1="70" x2="549" y2="71" stroke-width="0.9" />
-      <line x1="526" y1="77" x2="549" y2="78" stroke-width="0.9" />
-      <line x1="526" y1="84" x2="544" y2="85" stroke-width="0.9" />
-      <line x1="563" y1="71" x2="586" y2="70" stroke-width="0.9" />
-      <line x1="563" y1="78" x2="586" y2="77" stroke-width="0.9" />
-      <line x1="563" y1="85" x2="581" y2="84" stroke-width="0.9" />
+    <!-- Stacked folders with papers peeking out for wordbase -->
+    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 524 66 L 536 66 L 540 70 L 566 70 L 566 90 L 524 90 Z" />
+      <rect x="532" y="58" width="24" height="16" />
+      <line x1="536" y1="63" x2="551" y2="63" stroke-width="0.9" />
+      <path d="M 534 70 L 548 70 L 552 74 L 584 74 L 584 98 L 534 98 Z" />
+      <rect x="540" y="60" width="22" height="18" transform="rotate(-5 551 69)" />
+      <line x1="544" y1="65" x2="557" y2="64" stroke-width="0.9" />
+      <line x1="545" y1="69" x2="558" y2="68" stroke-width="0.9" />
+      <rect x="556" y="59" width="22" height="19" transform="rotate(4 567 68)" />
+      <line x1="560" y1="64" x2="574" y2="65" stroke-width="0.9" />
+      <line x1="560" y1="68" x2="572" y2="69" stroke-width="0.9" />
+      <path d="M 532 76 L 586 76 L 583 98 L 535 98 Z" />
     </g>
     <text x="556" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000">wordbase</text>
 
