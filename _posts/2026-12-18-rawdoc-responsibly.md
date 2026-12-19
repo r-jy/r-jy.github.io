@@ -26,7 +26,7 @@ Here's one proposal for lifting spirits: living documents that comprise a "wordb
 
 In a codebase, a pull request is valued for how isolated the changes are, how well they are situated within the broader system, and how well they reuse existing infrastructure. It must also be reviewed—typically by an assigned reviewer—before entering the codebase. And there are plenty of tools that track and assign changes, like ticket tracking in Atlassian or ServiceNow.
 
-Similarly, a wordbase would comprise words, documents, or folders of documents, updated through read requests—with, you guessed it, an assigned reviewer. (Assigned doc reviewers are already in place in plenty of teams, of course, but here the review acts as a real barrier to entry into the wordbase.) Just like code in pull requests, docs in read requests would also be valued for:
+Similarly, a wordbase would comprise words, documents, or folders of documents, updated through read requests—with, you guessed it, an assigned reviewer. Assigned doc reviewers are already in place in plenty of teams, of course, but here the review acts as a real barrier to entry into the wordbase. Just like code in pull requests, docs in read requests would also be valued for:
 
 - **Isolation**: how cleanly scoped the proposed changes are.
 - **Context**: how well they are situated within the broader system of projects—and how well they build on existing work rather than reinventing it.
