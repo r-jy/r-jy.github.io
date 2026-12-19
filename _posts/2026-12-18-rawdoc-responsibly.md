@@ -321,12 +321,24 @@ Opening to others and their proposals requires changing the social infrastructur
     <!-- Dashed arrows drifting into graveyard -->
     <line x1="248" y1="68" x2="310" y2="68" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
 
-    <!-- Graveyard (dead end) -->
-    <use href="#tombstone" transform="translate(346, 70)" />
-    <use href="#tombstone" transform="translate(374, 76)" />
-    <use href="#tombstone" transform="translate(402, 70)" />
-    <text x="374" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#555555">doc graveyard</text>
-    <text x="374" y="115" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#777777">(never reaches code)</text>
+    <!-- Graveyard -->
+    <use href="#tombstone" transform="translate(332, 70)" />
+    <use href="#tombstone" transform="translate(358, 76)" />
+    <use href="#tombstone" transform="translate(384, 70)" />
+    <text x="358" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#555555">doc graveyard</text>
+
+    <!-- Ambiguous / unclear link to codebase -->
+    <line x1="402" y1="68" x2="458" y2="68" stroke="#888888" stroke-width="1" stroke-dasharray="2,3" marker-end="url(#arrow3-muted)" />
+    <text x="430" y="61" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#666666">? ? ?</text>
+    <text x="430" y="83" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#777777">which version?</text>
+
+    <!-- Codebase on far right -->
+    <g stroke="#777777" stroke-width="1.1" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 466 56 L 466 78 C 466 82 510 82 510 78 L 510 56" />
+      <ellipse cx="488" cy="56" rx="22" ry="6" />
+    </g>
+    <text x="488" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#555555">&lt;/&gt;</text>
+    <text x="488" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">codebase</text>
 
     <!-- Horizontal divider between Panel A and Panel B -->
     <line x1="6" y1="130" x2="554" y2="130" stroke="#c9a7b5" stroke-width="1" />
