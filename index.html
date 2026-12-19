@@ -1,154 +1,44 @@
-<!DOCTYPE HTML>
-<html lang="en">
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <title>Rui-Jie Yew</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body {
-      background-color: #fff0f5;
-      color: #000000;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 13.5px;
-      margin: 25px 35px;
-      line-height: 1.45;
-    }
-    .profile-photo {
-      float: right;
-      margin-left: 28px;
-      margin-bottom: 16px;
-      margin-top: 10px;
-    }
-    .bio-wrapper {
-      max-width: 850px;
-    }
-    .clearfix::after {
-      content: "";
-      clear: both;
-      display: table;
-    }
-    h1 {
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 18pt;
-      font-weight: bold;
-      color: #000000;
-      margin-top: 28px;
-      margin-bottom: 8px;
-      text-transform: lowercase;
-    }
-    b, strong {
-      font-weight: bold;
-    }
-    a {
-      color: #0000ee;
-      text-decoration: underline;
-    }
-    a:visited {
-      color: #551a8b;
-    }
-    p {
-      margin-top: 6px;
-      margin-bottom: 12px;
-      max-width: 850px;
-    }
-    ul {
-      margin-top: 6px;
-      margin-bottom: 14px;
-      max-width: 850px;
-    }
-    li {
-      margin-bottom: 6px;
-    }
-    table.result {
-      width: 100%;
-      max-width: 850px;
-      border-collapse: collapse;
-      margin-top: 8px;
-    }
-    td.sheader {
-      font-family: Arial, Helvetica, sans-serif;
-      font-weight: bold;
-      font-size: 14px;
-      color: #777777; /* Gray section headers/years */
-      padding-top: 16px;
-      padding-bottom: 4px;
-      border-bottom: 1px solid #444444;
-    }
-    tr.bibline td {
-      padding: 6px 0px;
-      vertical-align: top;
-    }
-    td.bibref {
-      width: 45px;
-      font-weight: normal;
-    }
-    .bibtitle {
-      font-weight: bold;
-      color: #000000;
-    }
-    .award-tag {
-      font-style: italic;
-      color: #333333;
-    }
-    .exp-item {
-      cursor: default;
-    }
-    .exp-label {
-      font-weight: bold;
-      border-bottom: 1px dotted #555555;
-    }
-    .exp-orgs {
-      display: none;
-      font-weight: normal;
-    }
-    .exp-item:hover .exp-orgs,
-    .exp-item:focus .exp-orgs {
-      display: inline;
-    }
-  </style>
-</head>
-<body>
+---
+layout: default
+title: Rui-Jie Yew
+---
 
   <!-- ABOUT SECTION WITH RIGHT-MARGIN IMAGE -->
   <div class="bio-wrapper clearfix">
-    <img src="photo.jpg" width="140" alt="Rui-Jie Yew" class="profile-photo">
+    <img src="{{ '/photo.jpg' | relative_url }}" width="150" alt="Rui-Jie Yew" class="profile-photo">
     <h1>Rui-Jie Yew</h1>
     <p>
-      I am a final-year PhD student in computer science at <b><a href="https://cs.brown.edu">Brown University</a></b> and the <b><a href="http://cntr.brown.edu">CNTR</a></b>, where I am very fortunate to be advised by Professor Suresh Venkatasubramanian. Currently, I am an ML PhD / AI resident at <b><a href="https://x.company/factory/">[Google] X, The Moonshot Factory</a></b> building multi-agent systems. I was recently a spring 2026 law and society fellow at the <b><a href="https://simons.berkeley.edu/homepage">Simons Institute for the Theory of Computing at UC Berkeley</a></b>.
+      I am a final-year PhD student in computer science at <a href="https://cs.brown.edu">Brown University</a> and the <a href="http://cntr.brown.edu">CNTR</a>, where I am very fortunate to be advised by Professor Suresh Venkatasubramanian. Currently, I am a machine learning PhD / AI resident at <a href="https://x.company/factory/">[Google] X, The Moonshot Factory</a> building multi-agent systems. I was recently a spring 2026 law and society fellow at the <a href="https://simons.berkeley.edu/homepage">Simons Institute for the Theory of Computing at UC Berkeley</a>.
     </p>
 
     <p>
-        I am interested in technology and AI policy, with an emphasis on incentives, avoision, and alignment. I conduct interdisciplinary research and have co-authored research papers and blogposts (read: made friends) with lawyers, cryptographers, historians, political scientists, logicians, and machine learning scientists.
-      </p>
+      I am interested in technology and AI policy, with an emphasis on incentives [<a href="https://dl.acm.org/doi/10.1145/3514094.3534130" title="A Penalty Default Approach to Preemptive Harm Disclosure and Mitigation for AI Systems (AIES 2022)">3</a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3614407.3643707" title="Break It 'Til You Make It (ACM CS&amp;LAW 2024)">6</a>, <a href="https://dl.acm.org/doi/10.1145/3757887.3763017" title="Anti-Regulatory AI (ACM EAAMO 2025)">10</a>, <a href="https://arxiv.org/pdf/2512.11815" title="Video Deepfake Abuse (2026)">11</a>], avoision [<a href="https://arxiv.org/pdf/2506.01931" title="Red Teaming AI Policy: A Taxonomy of Avoision and the EU AI Act (ACM FAccT 2025)">9</a>], and alignment [<a href="https://openreview.net/pdf?id=f5wA3HvAfk" title="Red Teaming the Rules: An Adversarial Approach to Legal Alignment (ICLR Workshop 2026)">12</a>]. I conduct interdisciplinary research and have co-authored research papers and blogposts (read: made friends) with lawyers, cryptographers, historians, political scientists, logicians, and machine learning scientists.
+    </p>
 
-      <p>
-        Our work has received best paper awards and spotlight recognition at ICML Workshop on Generative AI and Law, ACM Designing Interactive Systems Conference, and the AAAI/ACM Conference on AI, Ethics, and Society.
-      </p>
-      <p>
-        My previous experience spans
-        <span class="exp-item" tabindex="0"><span class="exp-label">engineering</span><span class="exp-orgs"> (Google, Robinhood Markets)</span></span>,
-        <span class="exp-item" tabindex="0"><span class="exp-label">research</span><span class="exp-orgs"> (Sony AI, MIT CSAIL, UC Berkeley CHAI)</span></span>,
-        <span class="exp-item" tabindex="0"><span class="exp-label">risk management</span><span class="exp-orgs"> (National Institute of Standards and Technology, Robinhood Markets)</span></span>,
-        and
-        <span class="exp-item" tabindex="0"><span class="exp-label">security + privacy</span><span class="exp-orgs"> (Robinhood Markets, Google Anonymization, California Cybersecurity Taskforce)</span></span>
-        in the United States.
-      </p>
+    <p>
+      My previous experience spans
+      <span class="exp-item" tabindex="0"><span class="exp-label">engineering</span><span class="exp-orgs"> (Google, Robinhood Markets)</span></span>,
+      <span class="exp-item" tabindex="0"><span class="exp-label">research</span><span class="exp-orgs"> (Sony AI, MIT CSAIL, UC Berkeley CHAI)</span></span>,
+      <span class="exp-item" tabindex="0"><span class="exp-label">risk management</span><span class="exp-orgs"> (National Institute of Standards and Technology, Robinhood Markets)</span></span>,
+      and
+      <span class="exp-item" tabindex="0"><span class="exp-label">security + privacy</span><span class="exp-orgs"> (Robinhood Markets, Google Anonymization, California Cybersecurity Taskforce)</span></span>
+      in the United States.
+    </p>
 
-    <p>I was born in California's Bay Area and grew up in the East Bay. My name is pronounced like "boujee" with an "r" instead ;). </p>
+    <p>I was born in California's Bay Area and grew up in the East Bay. My name is pronounced like "boujee" with an "r" instead ;).</p>
 
     <p>Email: rjy@alum.mit.edu.</p>
   </div>
-  <br>
 
   <!-- NEWS SECTION -->
   <h1>news</h1>
-  <ul style="padding-left: 2em; margin-left: 2em; max-width: 85%;">
+  <ul class="news-list">
     <li><b>Nov 07, 2026</b>: Our work was featured in the <a href="https://simons.berkeley.edu/PolyTimes-2026-27?inline">Polynomial Times Magazine</a> by the Simons Institute for the Theory of Computing.</li>
     <li><b>Oct 30, 2026</b>: Gave a talk at Mila in <b>Montreal, Canada</b>.</li>
     <li><b>Sep 08, 2026</b>: Started a machine learning PhD residency at X, the Moonshot Factory (Google X) in <b>Mountain View, CA</b>.</li>
     <li><b>Jun 18, 2026</b>: Joined the California Cybersecurity Taskforce in the Emerging Technologies Subcommittee.</li>
     <li><b>May 26, 2026</b>: Started an internship in Security Risk Research and AI between Robinhood Markets' Security AI and GRC teams in <b>Menlo Park, CA</b>.</li>
-    <li><b>Apr 30, 2026</b>: Co-organized the Governance at the Technological Frontier Workshop at the Simons Institute for the Theory of Computing with Steven Luo and Greg Demirchyan, hosting the first-ever sitting public official at the Simons Institute.</li>
+    <li><b>Apr 30, 2026</b>: Co-organized the <a href="https://simons.berkeley.edu/workshops/governance-technological-frontier-translating-research-policy-ai-oversight">Governance at the Technological Frontier Workshop</a> at the Simons Institute for the Theory of Computing with Steven Luo and Greg Demirchyan, hosting the first-ever sitting public official at the Simons Institute.</li>
     <li><b>Feb 25, 2026</b>: Student volunteer for the <a href="https://www.sigecom.org/meetings/winter26/">2026 SIGecom Winter Meeting on Algorithmic Game Theory, AI, and the Law</a>.</li>
     <li><b>Feb 11, 2026</b>: Gave a talk on Alignment Problems in AI Governance at the Simons Institute for the Theory of Computing in <b>Berkeley, CA</b> with Greg Demirchyan. Recording available <a href="https://www.youtube.com/watch?v=rV2PFHQzj48">[here]</a>.</li>
     <li><b>Dec 05, 2025</b>: Defended my dissertation proposal! Super lucky to have Professors Serena Booth and Bryan Choi on my dissertation committee.</li>
@@ -160,11 +50,9 @@
     <li><b>Feb 17, 2025</b>: Gave a talk on Data Protection and AI for the <a href="https://zest-vessel-e71.notion.site/FATE-Society-Reading-Group-61723b738ba04f8daeb28512e6f8c64e">Mila - Quebec AI Institute FATE and Society Reading Group</a>.</li>
   </ul>
 
-  <br>
-
   <!-- TALKS SECTION -->
   <h1>selected talks</h1>
-  <ul style="padding-left: 2em; margin-left: 2em; max-width: 85%;">
+  <ul>
     <li>
       <b>Governance at the Technological Frontier</b> (April 30, 2026)<br>
       <i>Simons Institute for the Theory of Computing, UC Berkeley</i> — Q&amp;A with CA Senator leading AI bills. <a href="https://www.youtube.com/watch?v=05iGoQMcqKc&t=69s&pp=ygUVamVycnkgbWNuZXJuZXkgc2ltb25z">[video]</a>
@@ -187,8 +75,6 @@
     </li>
   </ul>
 
-  <br>
-
   <!-- PUBLICATIONS SECTION -->
   <h1>publications</h1>
   <table class="result">
@@ -204,9 +90,9 @@
     <tr class="bibline">
       <td class="bibref">[12]</td>
       <td>
-        <span class="bibtitle">Red Teaming the Rules: An Adversarial Approach to Legal Alignment.</span><br>
+        <a href="https://openreview.net/pdf?id=f5wA3HvAfk"><span class="bibtitle">Red Teaming the Rules: An Adversarial Approach to Legal Alignment.</span></a><br>
         Rui-Jie Yew, Greg Demirchyan.<br>
-        <i>ICLR Workshop on Algorithmic Fairness Across Alignment Procedures and Agentic Systems</i>, 2026.
+        <i>ICLR Workshop on Algorithmic Fairness Across Alignment Procedures and Agentic Systems</i>, 2026. <a href="https://openreview.net/pdf?id=f5wA3HvAfk">[pdf]</a>
       </td>
     </tr>
 
@@ -310,7 +196,3 @@
       </td>
     </tr>
   </table>
-
-  <br>
-</body>
-</html>

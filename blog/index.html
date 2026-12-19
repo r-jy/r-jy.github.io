@@ -1,0 +1,26 @@
+---
+layout: default
+title: blog
+---
+
+<div class="page-header">
+  <h1>blog</h1>
+</div>
+
+{% if site.posts.size > 0 %}
+<table class="result">
+  {% for post in site.posts %}
+  <tr class="bibline">
+    <td class="post-date-col">{{ post.date | date: "%b %d, %Y" }}</td>
+    <td>
+      <a href="{{ post.url | relative_url }}"><span class="bibtitle">{{ post.title }}</span></a>
+      {% if post.summary %}
+      <div class="post-excerpt">{{ post.summary }}</div>
+      {% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>Posts coming soon.</p>
+{% endif %}

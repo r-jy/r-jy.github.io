@@ -1,0 +1,5 @@
+title: Rui-Jie Yew
+description: PhD student in computer science at Brown University. Technology and AI policy, incentives, avoision, and alignment.
+url: "https://r-jy.github.io"
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
