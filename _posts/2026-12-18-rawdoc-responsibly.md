@@ -170,7 +170,7 @@ When a team (or an individual) jamming on the living branch decides a feature is
 - Who owns which part of the execution.
 
 <figure class="post-figure">
-  <svg viewBox="0 0 530 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2: Stick-figure diagram showing an authoring team exchanging a tracked read request and feedback with an assigned reviewer on an adjacent feature, followed by an explicit sign-off arrow accepting the doc into the wordbase.">
+  <svg viewBox="0 0 560 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2: Stick-figure diagram showing an authoring team exchanging a tracked read request and feedback with an assigned reviewer on an adjacent feature, followed by an explicit sign-off arrow accepting the doc into the wordbase.">
     <defs>
       <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
         <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#111111" />
@@ -184,6 +184,7 @@ When a team (or an individual) jamming on the living branch decides a feature is
       </g>
     </defs>
 
+    <g transform="translate(15, 0)">
     <!-- Authoring team (two stick figures) -->
     <use href="#stick-person" transform="translate(46, 74)" />
     <use href="#stick-person" transform="translate(76, 74)" />
@@ -227,6 +228,7 @@ When a team (or an individual) jamming on the living branch decides a feature is
 
     <!-- Subtle footer note inside diagram -->
     <text x="172" y="152" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">tracked &amp; assigned in tooling</text>
+    </g>
   </svg>
   <figcaption><b>Figure 2:</b> The read-request loop between an authoring team and an assigned reviewer.</figcaption>
 </figure>
