@@ -245,8 +245,8 @@ Just like pull requests, these "read requests" would be tracked and assigned in 
 
 Of course, there is a time and place for documents meant for thinking through blue-sky ideas that may not be executed yet, or shouldn't be forced onto a strict timeline. These ideas can belong in an isolated wordbase. In software engineering, research repos and production codebases are often split for the same reason.
 
-## rawdoc responsibly
+## rawdoccing responsibly
 
-Finally, this isn't a holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. It is simply much easier to generate a new doc than to read, review, or build on a colleague's. And when we spend all day talking to AI—something that is meant to speak directly to us—it's easy to lose the capacity to listen to others.
+Finally, this isn't a holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. It is simply much easier to generate a new doc than to read, review, or build on a colleague's. And when we spend all day talking to AI—something that speaks directly to us—it's easy to lose the capacity to listen to others.
 
 Opening to others means changing the social contract around how we write: building living wordbases, and rawdoccing responsibly.
