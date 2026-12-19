@@ -319,7 +319,11 @@ td.post-date-col {
 @media (max-width: 600px) {
   .page {
     margin: 22px auto 44px;
-    padding: 0 18px;
+    padding: 0 20px;
+  }
+
+  .site-nav {
+    margin-bottom: 20px;
   }
 
   .profile-photo {
@@ -329,10 +333,29 @@ td.post-date-col {
     margin: 0 0 14px 0;
   }
 
-  td.post-date-col {
+  table.blog-list,
+  table.blog-list tbody,
+  table.blog-list tr,
+  table.blog-list td {
     display: block;
-    width: auto;
-    padding-bottom: 0;
+    width: 100%;
+  }
+
+  table.blog-list tr.bibline {
+    margin-bottom: 18px;
+  }
+
+  table.blog-list tr.bibline td {
+    padding: 0;
+  }
+
+  table.blog-list td.post-date-col {
     font-size: 12.5px;
+    padding-right: 0;
+    margin-bottom: 3px;
+  }
+
+  table.blog-list .post-excerpt {
+    margin-top: 4px;
   }
 }
