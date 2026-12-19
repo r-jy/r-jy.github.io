@@ -397,22 +397,9 @@ Opening to others and their proposals requires changing the social infrastructur
     <line x1="65" y1="156" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
     <text x="72" y="130" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
 
-    <!-- ROW 2 CENTER: visual balance scale showing collaboration outweighing solo doc sprawl -->
-    <g stroke="#111111" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <!-- fulcrum triangle -->
-      <path d="M 289 232 L 299 216 L 309 232 Z" fill="#ffe6ef" />
-      <!-- tilted balance beam (left high = outweighed, right low = heavier/stronger) -->
-      <line x1="234" y1="200" x2="364" y2="222" stroke-width="1.4" />
-      <!-- left pan: solo 1-shot AI doc (lifted up) -->
-      <rect x="228" y="177" width="16" height="20" fill="#ffe6ef" stroke="#666666" stroke-width="1" />
-      <line x1="232" y1="183" x2="240" y2="183" stroke="#666666" stroke-width="0.9" />
-      <line x1="232" y1="188" x2="240" y2="188" stroke="#666666" stroke-width="0.9" />
-      <!-- right pan: two stick figures + check (weighing it down) -->
-      <use href="#mini-person" transform="translate(346, 206) scale(0.75)" />
-      <use href="#mini-person" transform="translate(362, 208) scale(0.75)" />
-    </g>
-    <text x="236" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#666666">1-shot doc</text>
-    <text x="354" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#000000">jam + review</text>
+    <!-- ROW 2 CENTER: reciprocity / recognition loop back from read request to people jamming -->
+    <path d="M 292 98 C 292 142, 168 142, 118 98" fill="none" stroke="#555555" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+    <text x="215" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">reciprocity + recognized review</text>
   </svg>
   <figcaption><b>Figure 3:</b> The full living wordbase ecosystem—connecting people jamming, reviewed read requests, tickets, and code, with countervailing incentives that reward collaboration over doc sprawl.</figcaption>
 </figure>
