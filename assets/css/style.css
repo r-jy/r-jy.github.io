@@ -13,9 +13,9 @@ body {
 }
 
 .page {
-  max-width: 660px;
+  max-width: 780px;
   margin: 40px auto 64px;
-  padding: 0 24px;
+  padding: 0 28px;
 }
 
 /* Minimal top navigation */
@@ -271,6 +271,7 @@ td.post-date-col {
 
 .post-figure svg {
   width: 100%;
+  max-width: 560px;
   height: auto;
   display: block;
 }
