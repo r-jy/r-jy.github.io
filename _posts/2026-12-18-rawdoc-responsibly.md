@@ -91,7 +91,7 @@ Whereas code changes start on a local branch, the documents that get "checked in
       <line x1="300" y1="49" x2="315" y2="49" stroke-width="1.1" />
     </g>
     <text x="312" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">read request</text>
-    <text x="312" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated doc change)</text>
+    <text x="312" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated feature add via doc)</text>
 
     <line x1="364" y1="42" x2="428" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
 
