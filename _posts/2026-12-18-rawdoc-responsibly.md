@@ -237,7 +237,7 @@ This dampens team spirit all around.
       <text x="314" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">&amp; next ideas</text>
     </g>
   </svg>
-  <figcaption><b>Figure 1:</b> Status quo doc sprawl (top) versus the living wordbase ecosystem (bottom)—not a ban on AI, just shifting AI from solo doc generation to supporting shared jamming, reviewed read requests, tickets, and code.</figcaption>
+  <figcaption><b>Figure 1:</b> Status quo doc sprawl (top) versus a living wordbase (bottom)—shifting AI from solo doc generation to supporting a shared workflow.</figcaption>
 </figure>
 
 ## the missing social contract
