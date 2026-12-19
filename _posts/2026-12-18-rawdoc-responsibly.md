@@ -181,7 +181,14 @@ This dampens team spirit all around.
       <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
       <line x1="434" y1="85" x2="434" y2="162" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
       <text x="424" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
-      <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(AI-assisted, owned)</text>
+      <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
+
+      <!-- Optional AI helper box (dashed = optional assist) -->
+      <rect x="276" y="114" width="36" height="22" fill="#ffe6ef" stroke="#666666" stroke-width="1" stroke-dasharray="3,2" />
+      <text x="294" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#444444">AI</text>
+      <text x="294" y="147" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#666666">(optional)</text>
+      <line x1="312" y1="125" x2="366" y2="125" stroke="#888888" stroke-width="0.9" stroke-dasharray="2,3" />
+      <line x1="276" y1="125" x2="232" y2="125" stroke="#888888" stroke-width="0.9" stroke-dasharray="2,3" />
 
       <line x1="464" y1="164" x2="464" y2="87" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
       <text x="474" y="121" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">updates</text>
@@ -197,7 +204,7 @@ This dampens team spirit all around.
 
       <!-- Blue-sky sandbox -->
       <rect x="10" y="152" width="184" height="90" fill="none" stroke="#888888" stroke-width="1" stroke-dasharray="4,3" />
-      <text x="102" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox (+ AI)</text>
+      <text x="102" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox</text>
       <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
         <path d="M 28 182 L 38 182 L 41 185 L 62 185 L 62 204 L 28 204 Z" />
         <rect x="35" y="175" width="18" height="12" transform="rotate(-4 44 181)" />
