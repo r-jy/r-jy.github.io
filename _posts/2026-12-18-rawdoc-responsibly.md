@@ -321,20 +321,12 @@ Opening to others and their proposals requires changing the social infrastructur
     <!-- Dashed arrows drifting into graveyard -->
     <line x1="248" y1="68" x2="310" y2="68" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
 
-    <!-- Graveyard -->
-    <use href="#tombstone" transform="translate(336, 70)" />
-    <use href="#tombstone" transform="translate(362, 76)" />
-    <use href="#tombstone" transform="translate(388, 70)" />
-    <text x="362" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#555555">doc graveyard</text>
-
-    <!-- Disconnected codebase on far right -->
-    <text x="434" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#888888">×  ×</text>
-    <g stroke="#888888" stroke-width="1.1" fill="#ffe6ef" stroke-linejoin="round" opacity="0.75">
-      <path d="M 468 56 L 468 78 C 468 82 512 82 512 78 L 512 56" />
-      <ellipse cx="490" cy="56" rx="22" ry="6" />
-    </g>
-    <text x="490" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#666666">&lt;/&gt;</text>
-    <text x="490" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#666666">codebase</text>
+    <!-- Graveyard (dead end) -->
+    <use href="#tombstone" transform="translate(346, 70)" />
+    <use href="#tombstone" transform="translate(374, 76)" />
+    <use href="#tombstone" transform="translate(402, 70)" />
+    <text x="374" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#555555">doc graveyard</text>
+    <text x="374" y="115" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#777777">(never reaches code)</text>
 
     <!-- Horizontal divider between Panel A and Panel B -->
     <line x1="6" y1="130" x2="554" y2="130" stroke="#c9a7b5" stroke-width="1" />
