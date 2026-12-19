@@ -106,38 +106,49 @@ This dampens team spirit all around.
 
     <!-- ========== PANEL B: LIVING WORDBASE ECOSYSTEM ========== -->
     <text x="6" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#000000">b. living wordbase ecosystem</text>
-    <rect x="466" y="137" width="82" height="18" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="3,2" />
-    <text x="507" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#555555">AI = optional</text>
 
     <g transform="translate(0, 160)">
-      <!-- ROW 1: living branch (people jamming) -> ready doc (checklist) -> read request (assigned review) -> wordbase -->
+      <!-- ROW 1: living branch (two people holding hands + optional AI) -> ready doc -> read request -> wordbase -->
       <rect x="53" y="-6" width="24" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
       <text x="65" y="4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
-      <use href="#mini-person" transform="translate(24, 48)" />
-      <use href="#mini-person" transform="translate(106, 48)" />
 
+      <!-- Wild leafy living branch behind/above the two people holding hands -->
       <g stroke="#111111" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M 65 58 C 65 46, 64 38, 62 24" />
-        <path d="M 64 46 C 55 42, 48 34, 41 26" />
-        <path d="M 64 40 C 73 36, 82 30, 89 22" />
-        <path d="M 53 38 C 51 30, 53 22, 55 16" />
-        <path d="M 75 34 C 81 28, 83 20, 81 14" />
-        <path d="M 65 51 C 73 50, 81 47, 87 42" />
-        <path d="M 41 26 C 35 24, 34 18, 40 18 C 44 18, 44 23, 41 26 Z" fill="#ffe6ef" />
-        <path d="M 55 16 C 50 12, 53 7, 58 10 C 61 12, 59 16, 55 16 Z" fill="#ffe6ef" />
-        <path d="M 62 24 C 58 18, 64 13, 67 18 C 69 21, 65 24, 62 24 Z" fill="#ffe6ef" />
-        <path d="M 81 14 C 79 8, 86 8, 87 13 C 87 16, 83 16, 81 14 Z" fill="#ffe6ef" />
-        <path d="M 89 22 C 93 17, 99 20, 95 25 C 93 27, 90 25, 89 22 Z" fill="#ffe6ef" />
-        <path d="M 87 42 C 92 39, 96 43, 92 46 C 89 47, 87 45, 87 42 Z" fill="#ffe6ef" />
+        <path d="M 65 44 C 65 36, 64 30, 62 20" />
+        <path d="M 64 38 C 55 34, 48 28, 41 22" />
+        <path d="M 64 34 C 73 30, 82 26, 89 20" />
+        <path d="M 53 31 C 51 24, 53 18, 55 13" />
+        <path d="M 75 29 C 81 24, 83 18, 81 12" />
+        <path d="M 41 22 C 35 20, 34 15, 40 15 C 44 15, 44 19, 41 22 Z" fill="#ffe6ef" />
+        <path d="M 55 13 C 50 9, 53 5, 58 8 C 61 10, 59 13, 55 13 Z" fill="#ffe6ef" />
+        <path d="M 62 20 C 58 15, 64 11, 67 15 C 69 18, 65 20, 62 20 Z" fill="#ffe6ef" />
+        <path d="M 81 12 C 79 7, 86 7, 87 11 C 87 14, 83 14, 81 12 Z" fill="#ffe6ef" />
+        <path d="M 89 20 C 93 15, 99 18, 95 22 C 93 24, 90 22, 89 20 Z" fill="#ffe6ef" />
+      </g>
+
+      <!-- Two stick figures holding hands right at the living branch -->
+      <g stroke="#111111" stroke-width="1.15" fill="none" stroke-linecap="round">
+        <!-- left person -->
+        <circle cx="54" cy="40" r="3.8" fill="#ffe6ef" />
+        <line x1="54" y1="43.8" x2="54" y2="54" />
+        <line x1="47" y1="48" x2="54" y2="48" />
+        <line x1="54" y1="54" x2="49" y2="62" />
+        <line x1="54" y1="54" x2="58" y2="62" />
+        <!-- right person -->
+        <circle cx="76" cy="40" r="3.8" fill="#ffe6ef" />
+        <line x1="76" y1="43.8" x2="76" y2="54" />
+        <line x1="76" y1="48" x2="83" y2="48" />
+        <line x1="76" y1="54" x2="72" y2="62" />
+        <line x1="76" y1="54" x2="81" y2="62" />
+        <!-- joined hands! -->
+        <path d="M 54 48 Q 65 52 76 48" />
       </g>
       <text x="65" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
       <text x="65" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(people jamming)</text>
 
       <line x1="120" y1="42" x2="154" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
 
-      <!-- Ready doc with checklist boxes + tiny optional AI pill -->
-      <rect x="172" y="0" width="24" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
-      <text x="184" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
+      <!-- Ready doc with checklist boxes -->
       <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 167 17 L 191 17 L 200 26 L 200 57 L 167 57 Z" />
         <path d="M 191 17 L 191 26 L 200 26" fill="none" />
@@ -153,9 +164,7 @@ This dampens team spirit all around.
 
       <line x1="212" y1="42" x2="250" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
 
-      <!-- Read request (doc + assigned reviewer) + tiny optional AI pill -->
-      <rect x="280" y="0" width="24" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
-      <text x="292" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
+      <!-- Read request (doc + assigned reviewer) -->
       <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 264 21 L 284 21 L 291 28 L 291 54 L 264 54 Z" />
         <path d="M 284 21 L 284 28 L 291 28" fill="none" />
@@ -188,8 +197,6 @@ This dampens team spirit all around.
 
       <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
       <line x1="434" y1="85" x2="434" y2="162" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
-      <rect x="366" y="110" width="22" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
-      <text x="377" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
       <text x="424" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
       <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
 
@@ -219,8 +226,6 @@ This dampens team spirit all around.
       <line x1="72" y1="188" x2="112" y2="188" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
       <line x1="114" y1="197" x2="74" y2="197" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
       <text x="93" y="183" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#666666">iterate</text>
-      <rect x="82" y="203" width="22" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
-      <text x="93" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
 
       <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 124 182 L 124 201 C 124 205 166 205 166 201 L 166 182" />
@@ -237,7 +242,7 @@ This dampens team spirit all around.
       <line x1="414" y1="194" x2="198" y2="194" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
       <path d="M 218 194 L 218 114 L 106 114 L 106 96" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
       <use href="#mini-person" transform="translate(314, 174) scale(0.85)" />
-      <text x="314" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">user testing / UAT</text>
+      <text x="314" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">user testing</text>
       <text x="314" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">&amp; next ideas</text>
     </g>
   </svg>
