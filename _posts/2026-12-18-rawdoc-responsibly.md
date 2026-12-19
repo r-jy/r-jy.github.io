@@ -11,7 +11,7 @@ Worse, many teams deal with a graveyard of design docs that are hard to track an
 
 This dampens team spirit all around.
 
-## The missing social contract
+## the missing social contract
 
 Design doc graveyards happen when there isn't a social contract that:
 
@@ -22,7 +22,7 @@ Without that shared norm, instead of reviewing or building on top of an existing
 
 Here's one proposal for lifting spirits: living documents that comprise a "wordbase."
 
-## From living branch to wordbase
+## from living branch to wordbase
 
 In a codebase, a pull request must be reviewed—typically by an assigned reviewer—before entering the codebase. And there are plenty of tools that track and assign changes, like ticket tracking in Atlassian or ServiceNow.
 
@@ -103,7 +103,7 @@ By **living** branch, I mean documents that people come back to and think togeth
 
 The final paper comes out of a process where we situate our thoughts in light of each other's. Valuing this process—which often looks like a lot of bullet points, suggested edits, and semi-complete sentences—over polish helps maintain executional honesty.
 
-## Checking in the doc
+## checking in the doc
 
 When a team (or an individual) jamming on the living branch decides a feature is ready to be "checked in" to the wordbase, the written feature would need sign-off on execution responsibility. This includes:
 
@@ -119,10 +119,10 @@ Someone working on a different feature—or a feature that the proposed change c
 
 Just like pull requests, these "read requests" would be tracked and assigned in tooling.
 
-## Making room to think big
+## making room to think big
 
 Of course, there is a time and place for documents meant for thinking through blue-sky ideas that may not be executed yet, or shouldn't be forced onto a strict timeline. In software engineering, research repos and production codebases are often split for the same reason. Those documents can live in a separate set of repositories.
 
-## I am but a cog in the machine
+## i am but a cog in the machine
 
 Finally, this is no holier-than-thou moment. I have definitely sent my fair share of one-shot AI-generated design docs. But it's only because they were sent to me first. ;)
