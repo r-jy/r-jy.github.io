@@ -241,7 +241,7 @@ Someone working on a different feature—or a feature that the proposed change c
 - The words in a read request are isolated changes to the design, situated in the context of their own features.
 - Other reviewers are reciprocating on their own read requests.
 
-Just like pull requests, these "read requests" would be tracked and assigned in tooling.
+Just like pull requests, these read requests would be tracked and assigned in tooling, with responding considered a key part of how team contributions are recognized.
 
 ## making room to think big
 
