@@ -7,7 +7,7 @@ summary: "Design doc graveyards, read requests, and borrowing the social contrac
 
 It's no secret that, along with an explosion in the amount of code generated, there is also an explosion in the generation of engineering design docs.
 
-Worse, many teams deal with a graveyard of design docs that are hard to track and were never executed on. People think they've come up with new ideas and projects for the team (and are excited by them!), only to find they were already articulated in a design doc lying dormant in a graveyard somewhere.
+Worse, many teams deal with a graveyard of design docs that are hard to track and were never executed on. People think they've come up with new ideas and projects for the team (and are excited by them!), only to find they were already articulated in a design doc lying dormant somewhere.
 
 This dampens team spirit all around.
 
@@ -402,13 +402,13 @@ Whereas code changes start on a local branch, the documents that get "checked in
   <figcaption><b>Figure 2:</b> Parallel workflow between a living wordbase and a codebase.</figcaption>
 </figure>
 
-By **living** branch, I mean a shared set of rough draft documents that people think together, or **jam**, in. The doc that eventually gets "checked in" might comprise a lot of "commits" by various team members, a result of joyful jamming.
+By **living** branch, I mean a shared set of rough draft documents that people think together, or **jam**, in. The doc that eventually gets checked in might comprise a lot of "commits" by various team members, a result of joyful jamming.
 
 I do research in tech policy and law, and my absolute favorite part of doing research is when my co-authors and I are jamming on the keyboard together in real time—mutually suggesting edits and adding thoughts onto a document as we go. The final paper comes out of a process where we situate our thoughts in light of each other's. Valuing this process—which often looks like a lot of bullet points, suggested edits, and semi-complete sentences—over polish helps maintain executional honesty.
 
 ## checking in the doc
 
-When a team (or an individual) jamming on the living branch decides their doc is ready to be "checked in" to the wordbase, there are a few items on the checklist before a read request can be submitted:
+When a team (or an individual) jamming on the living branch decides their doc is ready to be checked in to the wordbase, there are a few items on the checklist before a read request can be submitted:
 
 <ul class="checklist">
   <li>Who owns which part of the execution.</li>
@@ -488,14 +488,14 @@ Once a doc is checked into the wordbase, there should be enough information to g
 Someone working on a different feature—or a feature that the proposed change could touch—would be responsible for reviewing the document. That reviewer has some incentive to respond to it because:
 
 - The authoring team is expected to actually execute on it.
-- The words in a read request are isolated changes to the design, situated in the context of their own features.
+- The words in a read request are isolated changes to the design, situated in the context of the reviewer's own features.
 - Other reviewers are reciprocating on their own read requests.
 
 Just like pull requests, these read requests would be tracked and assigned in tooling, with responding considered a key part of how team contributions are recognized.
 
 ## making room to think big
 
-Of course, there is a time and place for documents meant for thinking through blue-sky ideas that may not be executed yet, or shouldn't be forced onto a strict timeline. These ideas can belong in an isolated wordbase. In software engineering, research repos and production codebases are often split for the same reason.
+Of course, there is a time and place for documents meant for thinking through blue-sky ideas that may not be executed yet, or that shouldn't be forced onto a strict timeline. These ideas can belong in an isolated wordbase. In software engineering, research repos and production codebases are often split for the same reason.
 
 ## rawdoccing responsibly
 
