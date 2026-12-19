@@ -106,7 +106,7 @@ This dampens team spirit all around.
 
     <!-- ========== PANEL B: LIVING WORDBASE ECOSYSTEM ========== -->
     <text x="6" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#000000">b. living wordbase ecosystem</text>
-    <text x="548" y="149" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">✦ optional AI</text>
+    <text x="548" y="149" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">✦ AI-assisted</text>
 
     <g transform="translate(0, 160)">
       <!-- ROW 1: living branch (two people holding hands + optional AI sparkle) -> ready doc -> read request -> wordbase -->
