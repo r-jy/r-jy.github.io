@@ -247,4 +247,4 @@ Of course, there is a time and place for documents meant for thinking through bl
 
 ## rawdoc responsibly
 
-Finally, this isn't a holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. But if we want less graveyard and more joyful jamming, we'll have to change the social contract to encourage living wordbases and rawdoc responsibly.
+Finally, this isn't a holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. But if we want less graveyard and more joyful jamming, we'll have to change the social contract to build living wordbases and rawdoc responsibly.
