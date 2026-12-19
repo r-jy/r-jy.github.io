@@ -24,12 +24,9 @@ Here's one proposal for lifting spirits: living documents that comprise a "wordb
 
 ## from living branch to wordbase
 
-In a codebase, a pull request must be reviewed—typically by an assigned reviewer—before entering the codebase. And there are plenty of tools that track and assign changes, like ticket tracking in Atlassian or ServiceNow.
+In a codebase, a pull request is valued for how well it is situated within the broader system and how isolated the changes are. It must also be reviewed—typically by an assigned reviewer—before entering the codebase. And there are plenty of tools that track and assign changes, like ticket tracking in Atlassian or ServiceNow.
 
-Similarly, a wordbase would comprise words, documents, or folders of documents, updated through read requests. Just like pull requests, read requests would also be valued for:
-
-- **Isolation**: how cleanly scoped the proposed changes are.
-- **Context**: how well they are situated within the broader system of projects.
+Similarly, a wordbase would comprise words, documents, or folders of documents and a read request would be valued for how well they are situated within the broader context of projects and how isolated the proposed changes are.
 
 Whereas code changes start on a local branch, the documents that get "checked in" to a wordbase should come from a **living** branch built for team collaboration.
 
