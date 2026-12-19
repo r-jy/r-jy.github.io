@@ -297,20 +297,31 @@ Whereas code changes start on a local branch, the documents that get "checked in
     <text x="482" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">check in</text>
 
     <!-- TOP ROW: WORDBASE -->
-    <!-- Wild leafy living branch icon centered around (145, 36) -->
-    <g stroke="#111111" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 145 56 C 145 44, 144 36, 142 22" />
-      <path d="M 144 44 C 134 40, 126 32, 118 24" />
-      <path d="M 144 38 C 154 34, 164 28, 172 20" />
-      <path d="M 132 36 C 130 28, 132 20, 134 14" />
-      <path d="M 156 32 C 162 26, 164 18, 162 12" />
-      <path d="M 145 49 C 154 48, 163 45, 170 40" />
-      <path d="M 118 24 C 112 22, 111 16, 117 16 C 121 16, 121 21, 118 24 Z" fill="#ffe6ef" />
-      <path d="M 134 14 C 129 10, 132 5, 137 8 C 140 10, 138 14, 134 14 Z" fill="#ffe6ef" />
-      <path d="M 142 22 C 138 16, 144 11, 147 16 C 149 19, 145 22, 142 22 Z" fill="#ffe6ef" />
-      <path d="M 162 12 C 160 6, 167 6, 168 11 C 168 14, 164 14, 162 12 Z" fill="#ffe6ef" />
-      <path d="M 172 20 C 176 15, 182 18, 178 23 C 176 25, 173 23, 172 20 Z" fill="#ffe6ef" />
-      <path d="M 170 40 C 175 37, 179 41, 175 44 C 172 45, 170 43, 170 40 Z" fill="#ffe6ef" />
+    <!-- Wild leafy living branch + two people holding hands centered around (145, 36) -->
+    <g stroke="#111111" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 145 44 C 145 36, 144 30, 142 20" />
+      <path d="M 144 38 C 135 34, 128 28, 121 22" />
+      <path d="M 144 34 C 153 30, 162 26, 169 20" />
+      <path d="M 133 31 C 131 24, 133 18, 135 13" />
+      <path d="M 155 29 C 161 24, 163 18, 161 12" />
+      <path d="M 121 22 C 115 20, 114 15, 120 15 C 124 15, 124 19, 121 22 Z" fill="#ffe6ef" />
+      <path d="M 135 13 C 130 9, 133 5, 138 8 C 141 10, 139 13, 135 13 Z" fill="#ffe6ef" />
+      <path d="M 142 20 C 138 15, 144 11, 147 15 C 149 18, 145 20, 142 20 Z" fill="#ffe6ef" />
+      <path d="M 161 12 C 159 7, 166 7, 167 11 C 167 14, 163 14, 161 12 Z" fill="#ffe6ef" />
+      <path d="M 169 20 C 173 15, 179 18, 175 22 C 173 24, 170 22, 169 20 Z" fill="#ffe6ef" />
+    </g>
+    <g stroke="#111111" stroke-width="1.15" fill="none" stroke-linecap="round">
+      <circle cx="134" cy="39" r="3.8" fill="#ffe6ef" />
+      <line x1="134" y1="42.8" x2="134" y2="52" />
+      <line x1="127" y1="47" x2="134" y2="47" />
+      <line x1="134" y1="52" x2="129" y2="60" />
+      <line x1="134" y1="52" x2="138" y2="60" />
+      <circle cx="156" cy="39" r="3.8" fill="#ffe6ef" />
+      <line x1="156" y1="42.8" x2="156" y2="52" />
+      <line x1="156" y1="47" x2="163" y2="47" />
+      <line x1="156" y1="52" x2="152" y2="60" />
+      <line x1="156" y1="52" x2="161" y2="60" />
+      <path d="M 134 47 Q 145 51 156 47" />
     </g>
     <text x="145" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
     <text x="145" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(team jam / many edits)</text>
