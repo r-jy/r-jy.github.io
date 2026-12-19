@@ -13,9 +13,9 @@ body {
 }
 
 .page {
-  max-width: 780px;
+  max-width: 660px;
   margin: 40px auto 64px;
-  padding: 0 28px;
+  padding: 0 24px;
 }
 
 /* Minimal top navigation */
