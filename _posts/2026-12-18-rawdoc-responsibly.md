@@ -106,11 +106,11 @@ This dampens team spirit all around.
 
     <!-- ========== PANEL B: LIVING WORDBASE ECOSYSTEM ========== -->
     <text x="6" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#000000">b. living wordbase ecosystem</text>
+    <text x="548" y="149" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">✦ optional AI</text>
 
     <g transform="translate(0, 160)">
-      <!-- ROW 1: living branch (two people holding hands + optional AI) -> ready doc -> read request -> wordbase -->
-      <rect x="53" y="-6" width="24" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
-      <text x="65" y="4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
+      <!-- ROW 1: living branch (two people holding hands + optional AI sparkle) -> ready doc -> read request -> wordbase -->
+      <text x="65" y="4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">✦</text>
 
       <!-- Wild leafy living branch behind/above the two people holding hands -->
       <g stroke="#111111" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -197,7 +197,7 @@ This dampens team spirit all around.
 
       <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
       <line x1="434" y1="85" x2="434" y2="162" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
-      <text x="424" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
+      <text x="424" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">✦ tickets</text>
       <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
 
       <line x1="464" y1="164" x2="464" y2="87" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
@@ -214,7 +214,7 @@ This dampens team spirit all around.
 
       <!-- Blue-sky sandbox -->
       <rect x="10" y="152" width="184" height="90" fill="none" stroke="#888888" stroke-width="1" stroke-dasharray="4,3" />
-      <text x="102" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox</text>
+      <text x="102" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox ✦</text>
       <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
         <path d="M 28 182 L 38 182 L 41 185 L 62 185 L 62 204 L 28 204 Z" />
         <rect x="35" y="175" width="18" height="12" transform="rotate(-4 44 181)" />
