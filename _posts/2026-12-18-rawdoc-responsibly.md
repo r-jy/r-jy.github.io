@@ -106,8 +106,8 @@ This dampens team spirit all around.
 
     <!-- ========== PANEL B: LIVING WORDBASE ECOSYSTEM ========== -->
     <text x="6" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#000000">b. living wordbase ecosystem</text>
-    <rect x="444" y="137" width="104" height="18" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="3,2" />
-    <text x="496" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">AI optional throughout</text>
+    <rect x="466" y="137" width="82" height="18" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="3,2" />
+    <text x="507" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#555555">AI = optional</text>
 
     <g transform="translate(0, 160)">
       <!-- ROW 1: living branch (people jamming) -> ready doc (checklist) -> read request (assigned review) -> wordbase -->
@@ -133,7 +133,9 @@ This dampens team spirit all around.
 
       <line x1="120" y1="42" x2="154" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
 
-      <!-- Ready doc with checklist boxes -->
+      <!-- Ready doc with checklist boxes + tiny optional AI pill -->
+      <rect x="172" y="0" width="24" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
+      <text x="184" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
       <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 167 17 L 191 17 L 200 26 L 200 57 L 167 57 Z" />
         <path d="M 191 17 L 191 26 L 200 26" fill="none" />
@@ -182,6 +184,8 @@ This dampens team spirit all around.
 
       <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
       <line x1="434" y1="85" x2="434" y2="162" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+      <rect x="366" y="110" width="22" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
+      <text x="377" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
       <text x="424" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
       <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
 
@@ -211,6 +215,8 @@ This dampens team spirit all around.
       <line x1="72" y1="188" x2="112" y2="188" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
       <line x1="114" y1="197" x2="74" y2="197" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
       <text x="93" y="183" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#666666">iterate</text>
+      <rect x="82" y="203" width="22" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
+      <text x="93" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
 
       <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 124 182 L 124 201 C 124 205 166 205 166 201 L 166 182" />
@@ -231,7 +237,7 @@ This dampens team spirit all around.
       <text x="314" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">&amp; next ideas</text>
     </g>
   </svg>
-  <figcaption><b>Figure 1:</b> Status quo doc sprawl (top) versus the living wordbase ecosystem (bottom), where people jam, review read requests, and connect docs to tickets and code.</figcaption>
+  <figcaption><b>Figure 1:</b> Status quo doc sprawl (top) versus the living wordbase ecosystem (bottom)—not a ban on AI, just shifting AI from solo doc generation to supporting shared jamming, reviewed read requests, tickets, and code.</figcaption>
 </figure>
 
 ## the missing social contract
