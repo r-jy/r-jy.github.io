@@ -244,7 +244,7 @@ Just like pull requests, these "read requests" would be tracked and assigned in 
 
 ## making room to think big
 
-Of course, there is a time and place for documents meant for thinking through blue-sky ideas that may not be executed yet, or shouldn't be forced onto a strict timeline. In software engineering, research repos and production codebases are often split for the same reason.
+Of course, there is a time and place for documents meant for thinking through blue-sky ideas that may not be executed yet, or shouldn't be forced onto a strict timeline. These ideas can belong in an isolated wordbase. In software engineering, research repos and production codebases are often split for the same reason.
 
 ## i am but a cog in the machine
 
