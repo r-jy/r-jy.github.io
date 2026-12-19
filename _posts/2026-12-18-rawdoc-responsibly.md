@@ -7,7 +7,7 @@ summary: "Design doc graveyards, read requests, and borrowing the social contrac
 
 It's no secret that, along with an explosion in the amount of code generated, there is also an explosion in the generation of engineering design docs.
 
-Worse, many teams deal with a graveyard of design docs that are hard to track and were never executed on. People think they've come up with new ideas and projects for the team (and are excited by them!), only to find they were already articulated in a design doc lying dormant somewhere.
+Worse, many teams sit on a graveyard of design docs that are hard to track and were never executed on. People think they've come up with new ideas and projects for the team (and are excited by them!), only to find they were already articulated in a design doc lying dormant somewhere.
 
 This dampens team spirit all around.
 
