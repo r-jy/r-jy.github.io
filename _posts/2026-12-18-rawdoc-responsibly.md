@@ -257,7 +257,7 @@ Finally, this is no holier-than-thou moment. I have sent my fair share of one-sh
 Opening to others and their proposals requires changing the social infrastructure around how we write. One way to do that? Supporting living wordbases and rawdoccing responsibly.
 
 <figure class="post-figure">
-  <svg viewBox="0 0 560 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3: The full living wordbase ecosystem—people jamming on a living branch, reviewed read requests, wordbase generating tickets into the codebase with updates back, an isolated wordbase for blue-sky ideas, and the countervailing incentives that favor collaboration over solo one-shot docs.">
+  <svg viewBox="0 0 560 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3: Two-panel comparison showing (top) status quo doc sprawl where isolated individuals prompt AI to generate disconnected docs that pile into a graveyard, versus (bottom) the living wordbase ecosystem where people jam together, review read requests, and connect docs to tickets and code.">
     <defs>
       <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
         <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#111111" />
@@ -273,133 +273,193 @@ Opening to others and their proposals requires changing the social infrastructur
         <line x1="0" y1="3" x2="-5" y2="12" stroke="#111111" stroke-width="1.1" stroke-linecap="round" />
         <line x1="0" y1="3" x2="5" y2="12" stroke="#111111" stroke-width="1.1" stroke-linecap="round" />
       </g>
+      <!-- Tiny doc icon -->
+      <g id="tiny-doc">
+        <rect x="-7" y="-9" width="14" height="18" fill="#ffe6ef" stroke="#666666" stroke-width="1" />
+        <line x1="-4" y1="-4" x2="4" y2="-4" stroke="#666666" stroke-width="0.8" />
+        <line x1="-4" y1="0" x2="4" y2="0" stroke="#666666" stroke-width="0.8" />
+        <line x1="-4" y1="4" x2="2" y2="4" stroke="#666666" stroke-width="0.8" />
+      </g>
+      <!-- Tiny tombstone icon -->
+      <g id="tombstone">
+        <path d="M -9 10 L -9 -2 A 9 9 0 0 1 9 -2 L 9 10 Z" fill="#ffe6ef" stroke="#666666" stroke-width="1.1" />
+        <line x1="-12" y1="10" x2="12" y2="10" stroke="#666666" stroke-width="1" />
+        <line x1="-4" y1="-1" x2="4" y2="-1" stroke="#888888" stroke-width="0.8" />
+        <line x1="-3" y1="3" x2="3" y2="3" stroke="#888888" stroke-width="0.8" />
+      </g>
     </defs>
 
-    <!-- ROW 1: living branch (people jamming) -> ready doc (checklist) -> read request (assigned review) -> wordbase -->
-    <!-- Two stick figures jamming on the living branch -->
-    <use href="#mini-person" transform="translate(24, 48)" />
-    <use href="#mini-person" transform="translate(106, 48)" />
+    <!-- ========== PANEL A: STATUS QUO (DOC SPRAWL) ========== -->
+    <text x="6" y="16" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#555555">a. status quo: doc sprawl</text>
 
-    <!-- Wild leafy living branch centered at (65, 38) -->
-    <g stroke="#111111" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 65 58 C 65 46, 64 38, 62 24" />
-      <path d="M 64 46 C 55 42, 48 34, 41 26" />
-      <path d="M 64 40 C 73 36, 82 30, 89 22" />
-      <path d="M 53 38 C 51 30, 53 22, 55 16" />
-      <path d="M 75 34 C 81 28, 83 20, 81 14" />
-      <path d="M 65 51 C 73 50, 81 47, 87 42" />
-      <path d="M 41 26 C 35 24, 34 18, 40 18 C 44 18, 44 23, 41 26 Z" fill="#ffe6ef" />
-      <path d="M 55 16 C 50 12, 53 7, 58 10 C 61 12, 59 16, 55 16 Z" fill="#ffe6ef" />
-      <path d="M 62 24 C 58 18, 64 13, 67 18 C 69 21, 65 24, 62 24 Z" fill="#ffe6ef" />
-      <path d="M 81 14 C 79 8, 86 8, 87 13 C 87 16, 83 16, 81 14 Z" fill="#ffe6ef" />
-      <path d="M 89 22 C 93 17, 99 20, 95 25 C 93 27, 90 25, 89 22 Z" fill="#ffe6ef" />
-      <path d="M 87 42 C 92 39, 96 43, 92 46 C 89 47, 87 45, 87 42 Z" fill="#ffe6ef" />
+    <!-- Solo people each prompting AI separately -->
+    <use href="#mini-person" transform="translate(36, 56)" />
+    <use href="#mini-person" transform="translate(36, 94)" />
+
+    <line x1="50" y1="54" x2="94" y2="54" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+    <line x1="50" y1="92" x2="94" y2="92" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+
+    <!-- AI boxes -->
+    <rect x="98" y="42" width="32" height="22" fill="#ffe6ef" stroke="#666666" stroke-width="1" />
+    <text x="114" y="57" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#444444">AI</text>
+    <rect x="98" y="80" width="32" height="22" fill="#ffe6ef" stroke="#666666" stroke-width="1" />
+    <text x="114" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#444444">AI</text>
+
+    <!-- Explosion of scattered 1-shot docs -->
+    <line x1="130" y1="53" x2="180" y2="44" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+    <line x1="130" y1="55" x2="180" y2="66" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+    <line x1="130" y1="90" x2="180" y2="82" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+    <line x1="130" y1="92" x2="180" y2="100" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+
+    <use href="#tiny-doc" transform="translate(198, 42) rotate(-8)" />
+    <use href="#tiny-doc" transform="translate(222, 54) rotate(7)" />
+    <use href="#tiny-doc" transform="translate(202, 74) rotate(-4)" />
+    <use href="#tiny-doc" transform="translate(228, 86) rotate(9)" />
+    <use href="#tiny-doc" transform="translate(196, 98) rotate(-6)" />
+    <text x="214" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">1-shot docs (unread)</text>
+
+    <!-- Dashed arrows drifting into graveyard -->
+    <line x1="248" y1="68" x2="310" y2="68" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+
+    <!-- Graveyard -->
+    <use href="#tombstone" transform="translate(336, 70)" />
+    <use href="#tombstone" transform="translate(362, 76)" />
+    <use href="#tombstone" transform="translate(388, 70)" />
+    <text x="362" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#555555">doc graveyard</text>
+
+    <!-- Disconnected codebase on far right -->
+    <text x="434" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#888888">×  ×</text>
+    <g stroke="#888888" stroke-width="1.1" fill="#ffe6ef" stroke-linejoin="round" opacity="0.75">
+      <path d="M 468 56 L 468 78 C 468 82 512 82 512 78 L 512 56" />
+      <ellipse cx="490" cy="56" rx="22" ry="6" />
     </g>
-    <text x="65" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
-    <text x="65" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(people jamming)</text>
+    <text x="490" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#666666">&lt;/&gt;</text>
+    <text x="490" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#666666">codebase</text>
 
-    <!-- Arrow 1 -> 2 -->
-    <line x1="120" y1="42" x2="154" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+    <!-- Horizontal divider between Panel A and Panel B -->
+    <line x1="6" y1="130" x2="554" y2="130" stroke="#c9a7b5" stroke-width="1" />
 
-    <!-- Ready doc with checklist boxes centered at (184, 37) -->
-    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
-      <path d="M 167 17 L 191 17 L 200 26 L 200 57 L 167 57 Z" />
-      <path d="M 191 17 L 191 26 L 200 26" fill="none" />
-      <!-- mini checkboxes + lines -->
-      <rect x="172" y="29" width="5" height="5" stroke-width="0.9" />
-      <line x1="180" y1="32" x2="194" y2="32" stroke-width="1" />
-      <rect x="172" y="38" width="5" height="5" stroke-width="0.9" />
-      <line x1="180" y1="41" x2="194" y2="41" stroke-width="1" />
-      <rect x="176" y="46" width="4.5" height="4.5" stroke-width="0.9" />
-      <line x1="183" y1="48.5" x2="194" y2="48.5" stroke-width="1" />
+    <!-- ========== PANEL B: LIVING WORDBASE ECOSYSTEM ========== -->
+    <text x="6" y="148" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#000000">b. living wordbase ecosystem</text>
+
+    <g transform="translate(0, 140)">
+      <!-- ROW 1: living branch (people jamming) -> ready doc (checklist) -> read request (assigned review) -> wordbase -->
+      <use href="#mini-person" transform="translate(24, 48)" />
+      <use href="#mini-person" transform="translate(106, 48)" />
+
+      <g stroke="#111111" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 65 58 C 65 46, 64 38, 62 24" />
+        <path d="M 64 46 C 55 42, 48 34, 41 26" />
+        <path d="M 64 40 C 73 36, 82 30, 89 22" />
+        <path d="M 53 38 C 51 30, 53 22, 55 16" />
+        <path d="M 75 34 C 81 28, 83 20, 81 14" />
+        <path d="M 65 51 C 73 50, 81 47, 87 42" />
+        <path d="M 41 26 C 35 24, 34 18, 40 18 C 44 18, 44 23, 41 26 Z" fill="#ffe6ef" />
+        <path d="M 55 16 C 50 12, 53 7, 58 10 C 61 12, 59 16, 55 16 Z" fill="#ffe6ef" />
+        <path d="M 62 24 C 58 18, 64 13, 67 18 C 69 21, 65 24, 62 24 Z" fill="#ffe6ef" />
+        <path d="M 81 14 C 79 8, 86 8, 87 13 C 87 16, 83 16, 81 14 Z" fill="#ffe6ef" />
+        <path d="M 89 22 C 93 17, 99 20, 95 25 C 93 27, 90 25, 89 22 Z" fill="#ffe6ef" />
+        <path d="M 87 42 C 92 39, 96 43, 92 46 C 89 47, 87 45, 87 42 Z" fill="#ffe6ef" />
+      </g>
+      <text x="65" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
+      <text x="65" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(people jamming)</text>
+
+      <line x1="120" y1="42" x2="154" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+
+      <!-- Ready doc with checklist boxes -->
+      <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+        <path d="M 167 17 L 191 17 L 200 26 L 200 57 L 167 57 Z" />
+        <path d="M 191 17 L 191 26 L 200 26" fill="none" />
+        <rect x="172" y="29" width="5" height="5" stroke-width="0.9" />
+        <line x1="180" y1="32" x2="194" y2="32" stroke-width="1" />
+        <rect x="172" y="38" width="5" height="5" stroke-width="0.9" />
+        <line x1="180" y1="41" x2="194" y2="41" stroke-width="1" />
+        <rect x="176" y="46" width="4.5" height="4.5" stroke-width="0.9" />
+        <line x1="183" y1="48.5" x2="194" y2="48.5" stroke-width="1" />
+      </g>
+      <text x="184" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000">ready doc</text>
+      <text x="184" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(checklist)</text>
+
+      <line x1="212" y1="42" x2="250" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+
+      <!-- Read request (doc + assigned reviewer) -->
+      <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+        <path d="M 264 21 L 284 21 L 291 28 L 291 54 L 264 54 Z" />
+        <path d="M 284 21 L 284 28 L 291 28" fill="none" />
+        <line x1="269" y1="33" x2="285" y2="33" stroke-width="1" />
+        <line x1="269" y1="40" x2="286" y2="40" stroke-width="1" />
+        <line x1="269" y1="47" x2="281" y2="47" stroke-width="1" />
+      </g>
+      <use href="#mini-person" transform="translate(310, 47)" />
+      <text x="292" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000">read request</text>
+      <text x="292" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(assigned review)</text>
+
+      <text x="366" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">✓ sign-off</text>
+      <line x1="330" y1="42" x2="402" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+
+      <!-- Wordbase stacked folders -->
+      <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M 416 26 L 428 26 L 432 30 L 458 30 L 458 50 L 416 50 Z" />
+        <rect x="424" y="18" width="24" height="16" />
+        <line x1="428" y1="23" x2="443" y2="23" stroke-width="0.9" />
+        <path d="M 426 30 L 440 30 L 444 34 L 476 34 L 476 58 L 426 58 Z" />
+        <rect x="432" y="20" width="22" height="18" transform="rotate(-5 443 29)" />
+        <line x1="436" y1="25" x2="449" y2="24" stroke-width="0.9" />
+        <line x1="437" y1="29" x2="450" y2="28" stroke-width="0.9" />
+        <rect x="448" y="19" width="22" height="19" transform="rotate(4 459 28)" />
+        <line x1="452" y1="24" x2="466" y2="25" stroke-width="0.9" />
+        <line x1="452" y1="28" x2="464" y2="29" stroke-width="0.9" />
+        <path d="M 424 36 L 478 36 L 475 58 L 427 58 Z" />
+      </g>
+      <text x="448" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000">wordbase</text>
+
+      <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
+      <line x1="434" y1="85" x2="434" y2="162" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+      <text x="424" y="121" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
+      <text x="424" y="134" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
+
+      <line x1="464" y1="164" x2="464" y2="87" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+      <text x="474" y="121" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">updates</text>
+      <text x="474" y="134" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">(if plans shift)</text>
+
+      <!-- Codebase cylinder -->
+      <g stroke="#444444" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+        <path d="M 420 178 L 420 205 C 420 210 476 210 476 205 L 476 178" />
+        <ellipse cx="448" cy="178" rx="28" ry="7.5" />
+      </g>
+      <text x="448" y="199" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#333333">&lt;/&gt;</text>
+      <text x="448" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#222222">codebase</text>
+
+      <!-- Blue-sky sandbox -->
+      <rect x="10" y="152" width="184" height="90" fill="none" stroke="#888888" stroke-width="1" stroke-dasharray="4,3" />
+      <text x="102" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox</text>
+      <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M 28 182 L 38 182 L 41 185 L 62 185 L 62 204 L 28 204 Z" />
+        <rect x="35" y="175" width="18" height="12" transform="rotate(-4 44 181)" />
+        <path d="M 26 187 L 64 187 L 62 204 L 28 204 Z" />
+      </g>
+      <text x="45" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">isolated</text>
+      <text x="45" y="229" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">wordbase</text>
+
+      <line x1="72" y1="188" x2="112" y2="188" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+      <line x1="114" y1="197" x2="74" y2="197" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
+      <text x="93" y="183" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#666666">iterate</text>
+
+      <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round">
+        <path d="M 124 182 L 124 201 C 124 205 166 205 166 201 L 166 182" />
+        <ellipse cx="145" cy="182" rx="21" ry="5.5" />
+      </g>
+      <text x="145" y="197" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#444444">&lt;/&gt;</text>
+      <text x="145" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">prototype</text>
+      <text x="145" y="229" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">codebase</text>
+
+      <line x1="65" y1="152" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+      <text x="72" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
+
+      <!-- Feedback loop from codebase back to living branch -->
+      <path d="M 414 196 C 315 196, 255 150, 116 96" fill="none" stroke="#555555" stroke-width="1.15" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+      <text x="295" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">lessons &amp; next iteration</text>
     </g>
-    <text x="184" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000">ready doc</text>
-    <text x="184" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(checklist)</text>
-
-    <!-- Arrow 2 -> 3 -->
-    <line x1="212" y1="42" x2="250" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
-
-    <!-- Read request (doc + assigned reviewer) centered at (298, 38) -->
-    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
-      <path d="M 264 21 L 284 21 L 291 28 L 291 54 L 264 54 Z" />
-      <path d="M 284 21 L 284 28 L 291 28" fill="none" />
-      <line x1="269" y1="33" x2="285" y2="33" stroke-width="1" />
-      <line x1="269" y1="40" x2="286" y2="40" stroke-width="1" />
-      <line x1="269" y1="47" x2="281" y2="47" stroke-width="1" />
-    </g>
-    <use href="#mini-person" transform="translate(310, 47)" />
-    <text x="292" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000">read request</text>
-    <text x="292" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(assigned review)</text>
-
-    <!-- Arrow 3 -> 4 -->
-    <text x="366" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">✓ sign-off</text>
-    <line x1="330" y1="42" x2="402" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
-
-    <!-- Wordbase stacked folders centered at (448, 40) -->
-    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M 416 26 L 428 26 L 432 30 L 458 30 L 458 50 L 416 50 Z" />
-      <rect x="424" y="18" width="24" height="16" />
-      <line x1="428" y1="23" x2="443" y2="23" stroke-width="0.9" />
-      <path d="M 426 30 L 440 30 L 444 34 L 476 34 L 476 58 L 426 58 Z" />
-      <rect x="432" y="20" width="22" height="18" transform="rotate(-5 443 29)" />
-      <line x1="436" y1="25" x2="449" y2="24" stroke-width="0.9" />
-      <line x1="437" y1="29" x2="450" y2="28" stroke-width="0.9" />
-      <rect x="448" y="19" width="22" height="19" transform="rotate(4 459 28)" />
-      <line x1="452" y1="24" x2="466" y2="25" stroke-width="0.9" />
-      <line x1="452" y1="28" x2="464" y2="29" stroke-width="0.9" />
-      <path d="M 424 36 L 478 36 L 475 58 L 427 58 Z" />
-    </g>
-    <text x="448" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000">wordbase</text>
-
-    <!-- VERTICAL CONNECTOR: wordbase <-> codebase -->
-    <line x1="434" y1="85" x2="434" y2="168" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
-    <text x="424" y="124" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">tickets</text>
-    <text x="424" y="137" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(owned &amp; tracked)</text>
-
-    <line x1="464" y1="170" x2="464" y2="87" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-    <text x="474" y="124" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">updates</text>
-    <text x="474" y="137" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">(if plans shift)</text>
-
-    <!-- ROW 2 RIGHT: codebase cylinder centered at (448, 198) -->
-    <g stroke="#444444" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
-      <path d="M 420 184 L 420 211 C 420 216 476 216 476 211 L 476 184" />
-      <ellipse cx="448" cy="184" rx="28" ry="7.5" />
-    </g>
-    <text x="448" y="205" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#333333">&lt;/&gt;</text>
-    <text x="448" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#222222">codebase</text>
-
-    <!-- ROW 2 LEFT: isolated wordbase <-> prototype codebase (blue-sky sandbox) -->
-    <rect x="10" y="156" width="184" height="94" fill="none" stroke="#888888" stroke-width="1" stroke-dasharray="4,3" />
-    <text x="102" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">blue-sky sandbox</text>
-    <!-- mini isolated wordbase folder -->
-    <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M 28 186 L 38 186 L 41 189 L 62 189 L 62 208 L 28 208 Z" />
-      <rect x="35" y="179" width="18" height="12" transform="rotate(-4 44 185)" />
-      <path d="M 26 191 L 64 191 L 62 208 L 28 208 Z" />
-    </g>
-    <text x="45" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">isolated</text>
-    <text x="45" y="233" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">wordbase</text>
-
-    <!-- two-way iterate arrows -->
-    <line x1="72" y1="192" x2="112" y2="192" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
-    <line x1="114" y1="201" x2="74" y2="201" stroke="#666666" stroke-width="1" marker-end="url(#arrow3-muted)" />
-    <text x="93" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#666666">iterate</text>
-
-    <!-- mini prototype codebase cylinder -->
-    <g stroke="#555555" stroke-width="1.05" fill="#ffe6ef" stroke-linejoin="round">
-      <path d="M 124 186 L 124 205 C 124 209 166 209 166 205 L 166 186" />
-      <ellipse cx="145" cy="186" rx="21" ry="5.5" />
-    </g>
-    <text x="145" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#444444">&lt;/&gt;</text>
-    <text x="145" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">prototype</text>
-    <text x="145" y="233" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">codebase</text>
-
-    <line x1="65" y1="156" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-    <text x="72" y="130" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
-
-    <!-- ECOSYSTEM FEEDBACK LOOP: codebase feeds lessons & next iteration back to living branch -->
-    <path d="M 414 198 C 315 198, 255 152, 116 96" fill="none" stroke="#555555" stroke-width="1.15" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-    <text x="295" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">lessons &amp; next iteration</text>
   </svg>
-  <figcaption><b>Figure 3:</b> People jamming, reviewed read requests, tickets, and code, with countervailing incentives that reward collaboration over doc sprawl.</figcaption>
+  <figcaption><b>Figure 3:</b> Status quo doc sprawl (top) versus the living wordbase ecosystem (bottom), where people jam, review read requests, and connect docs to tickets and code.</figcaption>
 </figure>
