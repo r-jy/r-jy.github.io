@@ -91,7 +91,6 @@ This dampens team spirit all around.
     <text x="488" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#555555">&lt;/&gt;</text>
     <text x="488" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">codebase</text>
   </svg>
-  <figcaption><b>Figure 1:</b> Status quo doc sprawl.</figcaption>
 </figure>
 
 ## the missing social contract
@@ -246,7 +245,6 @@ Whereas code changes start on a local branch, the documents that get "checked in
     <text x="482" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#333333">&lt;/&gt;</text>
     <text x="482" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">codebase</text>
   </svg>
-  <figcaption><b>Figure 2:</b> Parallel workflow between a living wordbase and a codebase.</figcaption>
 </figure>
 
 By **living** branch, I mean a shared set of rough draft documents that people think together, or **jam**, in. The doc that eventually gets checked in might comprise a lot of "commits" by various team members, a result of joyful jamming.
@@ -329,7 +327,6 @@ Once a doc is checked into the wordbase, there should be enough information to g
     <text x="172" y="152" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">tracked &amp; assigned in tooling</text>
     </g>
   </svg>
-  <figcaption><b>Figure 3:</b> The read-request loop between an authoring team and an assigned reviewer.</figcaption>
 </figure>
 
 Someone working on a different feature—or a feature that the proposed change could touch—would be responsible for reviewing the document. That reviewer has some incentive to respond to it because:
@@ -494,5 +491,4 @@ Opening to others and their proposals requires changing the social infrastructur
     <text x="314" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">user testing</text>
     <text x="314" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">&amp; next ideas</text>
   </svg>
-  <figcaption><b>Figure 4:</b> The living wordbase ecosystem.</figcaption>
 </figure>
