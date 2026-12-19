@@ -343,7 +343,7 @@ Of course, there is a time and place for documents meant for thinking through bl
 
 ## rawdoccing responsibly
 
-Finally, this is no holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. When we spend all day talking to AI—something that speaks directly to us—it's easy to lose the capacity to listen to others.
+Finally, this is no holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. When we spend all day talking to AI, it's easy to lose the capacity to speak to or listen to others.
 
 Opening to others and their proposals requires changing the social infrastructure around how we write. One way to do that? Supporting living wordbases and rawdoccing responsibly.
 
