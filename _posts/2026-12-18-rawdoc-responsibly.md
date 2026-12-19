@@ -247,4 +247,4 @@ Of course, there is a time and place for documents meant for thinking through bl
 
 ## mutually assured doc-splosion
 
-Finally, this is no holier-than-thou moment. I have definitely sent my fair share of one-shot AI-generated design docs. It's easier to engage with AI than to engage with a colleague's design doc, and it's hard to resist when the norm is already mutually assured doc-splosion. But if we want less graveyard and more joyful jamming, we'll have to change the social contract—and rawdoc responsibly.
+Finally, this is no holier-than-thou moment, nor is it a plea to ban AI from writing. I have definitely sent my fair share of one-shot AI-generated design docs. It's easier to engage with AI than to engage with a colleague's design doc, and it's hard to resist when the norm is already mutually assured doc-splosion. But if we want less graveyard and more joyful jamming, we'll have to change the social contract—and rawdoc responsibly.
