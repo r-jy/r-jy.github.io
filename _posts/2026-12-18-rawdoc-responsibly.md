@@ -414,7 +414,7 @@ When a team (or an individual) jamming on the living branch decides their doc is
   <li>Who owns which part of the execution.</li>
   <li>When the feature(s) will be ready and in what form.
     <ul class="checklist">
-      <li>If things change, how that will be represented.</li>
+      <li>If things change, how that will be represented back in the wordbase.</li>
     </ul>
   </li>
 </ul><!-- /checklist -->
