@@ -18,7 +18,7 @@ Design doc graveyards happen when there isn't a social contract that:
 - Design docs are actually reviewed—meaning someone is responsible for reviewing them and valued for doing so.
 - Authors execute on what's in their design doc, with clear ownership over portions of the articulated design.
 
-Without that shared norm, instead of reviewing or building on top of an existing doc, new docs are generated that reference the original—multiplying the graveyard rather than moving a shared plan forward.
+Without that shared norm, instead of reviewing or building on top of an existing doc, new docs are generated—multiplying the graveyard rather than moving a shared plan forward.
 
 Here's one proposal for lifting spirits: living documents that comprise a "wordbase."
 
