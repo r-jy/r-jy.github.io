@@ -397,9 +397,9 @@ Opening to others and their proposals requires changing the social infrastructur
     <line x1="65" y1="156" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
     <text x="72" y="130" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
 
-    <!-- ROW 2 CENTER: reciprocity / recognition loop back from read request to people jamming -->
-    <path d="M 292 98 C 292 142, 168 142, 118 98" fill="none" stroke="#555555" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-    <text x="215" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">reciprocity + recognized review</text>
+    <!-- ECOSYSTEM FEEDBACK LOOP: codebase feeds lessons & next iteration back to living branch -->
+    <path d="M 414 198 C 315 198, 255 152, 116 96" fill="none" stroke="#555555" stroke-width="1.15" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+    <text x="295" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">lessons &amp; next iteration</text>
   </svg>
   <figcaption><b>Figure 3:</b> People jamming, reviewed read requests, tickets, and code, with countervailing incentives that reward collaboration over doc sprawl.</figcaption>
 </figure>
