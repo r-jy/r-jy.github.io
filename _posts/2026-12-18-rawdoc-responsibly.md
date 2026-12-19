@@ -111,6 +111,8 @@ This dampens team spirit all around.
 
     <g transform="translate(0, 160)">
       <!-- ROW 1: living branch (people jamming) -> ready doc (checklist) -> read request (assigned review) -> wordbase -->
+      <rect x="53" y="-6" width="24" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
+      <text x="65" y="4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
       <use href="#mini-person" transform="translate(24, 48)" />
       <use href="#mini-person" transform="translate(106, 48)" />
 
@@ -151,7 +153,9 @@ This dampens team spirit all around.
 
       <line x1="212" y1="42" x2="250" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
 
-      <!-- Read request (doc + assigned reviewer) -->
+      <!-- Read request (doc + assigned reviewer) + tiny optional AI pill -->
+      <rect x="280" y="0" width="24" height="13" fill="#ffe6ef" stroke="#777777" stroke-width="0.9" stroke-dasharray="2,2" />
+      <text x="292" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#555555">AI</text>
       <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
         <path d="M 264 21 L 284 21 L 291 28 L 291 54 L 264 54 Z" />
         <path d="M 284 21 L 284 28 L 291 28" fill="none" />
