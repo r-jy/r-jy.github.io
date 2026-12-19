@@ -165,7 +165,7 @@ Whereas code changes start on a local branch, the documents that get "checked in
   <figcaption><b>Figure 1:</b> Parallel workflow between a living wordbase and a codebase.</figcaption>
 </figure>
 
-By **living** branch, I mean a shared set of rough draft documents that people come back to and think together in.
+By **living** branch, I mean a shared set of rough draft documents that people think together, or **jam**, in.
 
 I do research in tech policy and law, and my absolute favorite part of doing research is when my co-authors and I are jamming on the keyboard together in real time—mutually suggesting edits and adding thoughts onto a document as we go.
 
