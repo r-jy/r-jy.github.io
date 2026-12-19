@@ -34,7 +34,7 @@ Similarly, a wordbase would comprise words, documents, or folders of documents, 
 Whereas code changes start on a local branch, the documents that get "checked in" to a wordbase should come from a **living** branch built for team collaboration.
 
 <figure class="post-figure">
-  <svg viewBox="0 0 675 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1: System diagram comparing the wordbase workflow (living branch, read request, wordbase) in parallel with the codebase workflow (local branch, pull request, codebase).">
+  <svg viewBox="0 0 675 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1: System diagram comparing the wordbase workflow (a wild leafy living branch, a folded-corner document read request, and a wordbase cloud) in parallel with the codebase workflow (a git local branch, a code diff pull request, and a codebase cloud).">
     <defs>
       <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
         <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#111111" />
@@ -42,51 +42,104 @@ Whereas code changes start on a local branch, the documents that get "checked in
     </defs>
 
     <!-- Row labels -->
-    <text x="6" y="57" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#444444">wordbase</text>
-    <text x="6" y="167" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#444444">codebase</text>
+    <text x="6" y="48" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#444444">wordbase</text>
+    <text x="6" y="176" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#444444">codebase</text>
 
     <!-- Vertical dashed parallel lines -->
-    <line x1="175" y1="76" x2="175" y2="138" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
-    <line x1="383" y1="76" x2="383" y2="138" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
-    <line x1="585" y1="76" x2="585" y2="138" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
+    <line x1="175" y1="92" x2="175" y2="140" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
+    <line x1="383" y1="92" x2="383" y2="140" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
+    <line x1="588" y1="80" x2="588" y2="132" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" />
 
     <!-- Middle parallel labels -->
-    <rect x="130" y="98" width="90" height="16" fill="#ffe6ef" />
-    <text x="175" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">draft / iterate</text>
+    <rect x="130" y="106" width="90" height="16" fill="#ffe6ef" />
+    <text x="175" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">draft / iterate</text>
 
-    <rect x="333" y="98" width="100" height="16" fill="#ffe6ef" />
-    <text x="383" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">assigned review</text>
+    <rect x="333" y="106" width="100" height="16" fill="#ffe6ef" />
+    <text x="383" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">assigned review</text>
 
-    <rect x="548" y="98" width="74" height="16" fill="#ffe6ef" />
-    <text x="585" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">check in</text>
+    <rect x="551" y="98" width="74" height="16" fill="#ffe6ef" />
+    <text x="588" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#555555">check in</text>
 
-    <!-- Top row: WordBase -->
-    <rect x="95" y="28" width="160" height="48" fill="#ffe6ef" stroke="#111111" stroke-width="1.2" />
-    <text x="175" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
-    <text x="175" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(team jam / many edits)</text>
-    <line x1="255" y1="52" x2="300" y2="52" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
+    <!-- TOP ROW: WORDBASE -->
+    <!-- Wild leafy living branch icon centered around (175, 36) -->
+    <g stroke="#111111" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- trunk & wild boughs -->
+      <path d="M 175 56 C 175 44, 174 36, 172 22" />
+      <path d="M 174 44 C 164 40, 156 32, 148 24" />
+      <path d="M 174 38 C 184 34, 194 28, 202 20" />
+      <path d="M 162 36 C 160 28, 162 20, 164 14" />
+      <path d="M 186 32 C 192 26, 194 18, 192 12" />
+      <path d="M 175 49 C 184 48, 193 45, 200 40" />
+      <!-- little leaves -->
+      <path d="M 148 24 C 142 22, 141 16, 147 16 C 151 16, 151 21, 148 24 Z" fill="#ffe6ef" />
+      <path d="M 164 14 C 159 10, 162 5, 167 8 C 170 10, 168 14, 164 14 Z" fill="#ffe6ef" />
+      <path d="M 172 22 C 168 16, 174 11, 177 16 C 179 19, 175 22, 172 22 Z" fill="#ffe6ef" />
+      <path d="M 192 12 C 190 6, 197 6, 198 11 C 198 14, 194 14, 192 12 Z" fill="#ffe6ef" />
+      <path d="M 202 20 C 206 15, 212 18, 208 23 C 206 25, 203 23, 202 20 Z" fill="#ffe6ef" />
+      <path d="M 200 40 C 205 37, 209 41, 205 44 C 202 45, 200 43, 200 40 Z" fill="#ffe6ef" />
+    </g>
+    <text x="175" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
+    <text x="175" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(team jam / many edits)</text>
 
-    <rect x="303" y="28" width="160" height="48" fill="#ffe6ef" stroke="#111111" stroke-width="1.2" />
-    <text x="383" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">read request</text>
-    <text x="383" y="65" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated doc change)</text>
-    <line x1="463" y1="52" x2="518" y2="52" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
+    <line x1="238" y1="42" x2="328" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
 
-    <path d="M 544 76 L 626 76 C 643 76 654 67 654 55 C 654 44 645 36 633 35 C 629 22 616 15 600 17 C 590 10 573 11 564 21 C 549 20 536 29 536 42 C 525 45 520 53 522 63 C 524 71 533 76 544 76 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" />
-    <text x="588" y="56" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#000000">wordbase</text>
+    <!-- Folded-corner document icon for read request centered around (383, 35) -->
+    <g stroke="#111111" stroke-width="1.3" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 365 14 L 391 14 L 401 24 L 401 56 L 365 56 Z" />
+      <path d="M 391 14 L 391 24 L 401 24" fill="none" />
+      <line x1="371" y1="28" x2="388" y2="28" stroke-width="1.1" />
+      <line x1="371" y1="35" x2="395" y2="35" stroke-width="1.1" />
+      <line x1="371" y1="42" x2="395" y2="42" stroke-width="1.1" />
+      <line x1="371" y1="49" x2="386" y2="49" stroke-width="1.1" />
+    </g>
+    <text x="383" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">read request</text>
+    <text x="383" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated doc change)</text>
 
-    <!-- Bottom row: CodeBase -->
-    <rect x="95" y="138" width="160" height="48" fill="#ffe6ef" stroke="#444444" stroke-width="1.1" />
-    <text x="175" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#222222">local branch</text>
-    <text x="175" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(many commits)</text>
-    <line x1="255" y1="162" x2="300" y2="162" stroke="#444444" stroke-width="1.1" marker-end="url(#arrow)" />
+    <line x1="436" y1="42" x2="518" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow)" />
 
-    <rect x="303" y="138" width="160" height="48" fill="#ffe6ef" stroke="#444444" stroke-width="1.1" />
-    <text x="383" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#222222">pull request</text>
-    <text x="383" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated code diff)</text>
-    <line x1="463" y1="162" x2="518" y2="162" stroke="#444444" stroke-width="1.1" marker-end="url(#arrow)" />
+    <!-- Wordbase cloud -->
+    <path d="M 544 72 L 626 72 C 643 72 654 63 654 51 C 654 40 645 32 633 31 C 629 18 616 11 600 13 C 590 6 573 7 564 17 C 549 16 536 25 536 38 C 525 41 520 49 522 59 C 524 67 533 72 544 72 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" />
+    <text x="588" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#000000">wordbase</text>
 
-    <path d="M 544 186 L 626 186 C 643 186 654 177 654 165 C 654 154 645 146 633 145 C 629 132 616 125 600 127 C 590 120 573 121 564 131 C 549 130 536 139 536 152 C 525 155 520 163 522 173 C 524 181 533 186 544 186 Z" fill="#ffe6ef" stroke="#444444" stroke-width="1.3" stroke-linejoin="round" />
-    <text x="588" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">codebase</text>
+    <!-- BOTTOM ROW: CODEBASE -->
+    <!-- Git branch icon for local branch centered around (175, 166) -->
+    <g stroke="#444444" stroke-width="1.3" fill="#ffe6ef" stroke-linecap="round">
+      <line x1="146" y1="176" x2="204" y2="176" />
+      <path d="M 158 176 C 166 176, 168 158, 178 158 L 200 158" fill="none" />
+      <circle cx="152" cy="176" r="3.2" />
+      <circle cx="179" cy="158" r="3.2" />
+      <circle cx="196" cy="158" r="3.2" />
+      <circle cx="196" cy="176" r="3.2" />
+    </g>
+    <text x="175" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#222222">local branch</text>
+    <text x="175" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(many commits)</text>
+
+    <line x1="238" y1="168" x2="328" y2="168" stroke="#444444" stroke-width="1.1" marker-end="url(#arrow)" />
+
+    <!-- Code diff page icon for pull request centered around (383, 166) -->
+    <g stroke="#444444" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 365 145 L 391 145 L 401 155 L 401 186 L 365 186 Z" />
+      <path d="M 391 145 L 391 155 L 401 155" fill="none" />
+      <!-- + line -->
+      <line x1="371" y1="160" x2="375" y2="160" stroke-width="1.1" />
+      <line x1="373" y1="158" x2="373" y2="162" stroke-width="1.1" />
+      <line x1="379" y1="160" x2="394" y2="160" stroke-width="1.1" />
+      <!-- - line -->
+      <line x1="371" y1="168" x2="375" y2="168" stroke-width="1.1" />
+      <line x1="379" y1="168" x2="391" y2="168" stroke-width="1.1" />
+      <!-- + line -->
+      <line x1="371" y1="176" x2="375" y2="176" stroke-width="1.1" />
+      <line x1="373" y1="174" x2="373" y2="178" stroke-width="1.1" />
+      <line x1="379" y1="176" x2="395" y2="176" stroke-width="1.1" />
+    </g>
+    <text x="383" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#222222">pull request</text>
+    <text x="383" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#555555">(isolated code diff)</text>
+
+    <line x1="436" y1="168" x2="518" y2="168" stroke="#444444" stroke-width="1.1" marker-end="url(#arrow)" />
+
+    <!-- Codebase cloud -->
+    <path d="M 544 196 L 626 196 C 643 196 654 187 654 175 C 654 164 645 156 633 155 C 629 142 616 135 600 137 C 590 130 573 131 564 141 C 549 140 536 149 536 162 C 525 165 520 173 522 183 C 524 191 533 196 544 196 Z" fill="#ffe6ef" stroke="#444444" stroke-width="1.3" stroke-linejoin="round" />
+    <text x="588" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#222222">codebase</text>
   </svg>
   <figcaption><b>Figure 1:</b> Parallel workflow between a living wordbase and a codebase.</figcaption>
 </figure>
