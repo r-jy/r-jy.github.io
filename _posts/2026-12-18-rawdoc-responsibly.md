@@ -164,9 +164,8 @@ I do research in tech policy and law, and my absolute favorite part of doing res
 When a team (or an individual) jamming on the living branch decides their doc is ready to be "checked in" to the wordbase, there are a few items on the checklist before a read request can be submitted:
 
 <ul class="checklist">
-  <li>How (inevitable) changes during technical execution will be reflected.</li>
   <li>Who owns which part of the execution.</li>
-  <li>When the feature will be ready and in what form.</li>
+  <li>When the feature(s) will be ready and in what form, and if things change, how that will be represented.</li>
 </ul>
 
 Once a doc is checked into the wordbase, there should be enough information to generate and assign tickets for the features it specifies.
