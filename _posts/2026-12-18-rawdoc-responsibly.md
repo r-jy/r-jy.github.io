@@ -275,49 +275,65 @@ Opening to others and their proposals requires changing the social infrastructur
       </g>
     </defs>
 
-    <!-- ROW 1: living branch (with people jamming) -> read request (with reviewer) -> wordbase -->
+    <!-- ROW 1: living branch (people jamming) -> ready doc (checklist) -> read request (assigned review) -> wordbase -->
     <!-- Two stick figures jamming on the living branch -->
-    <use href="#mini-person" transform="translate(34, 48)" />
-    <use href="#mini-person" transform="translate(124, 48)" />
+    <use href="#mini-person" transform="translate(24, 48)" />
+    <use href="#mini-person" transform="translate(106, 48)" />
 
-    <!-- Wild leafy living branch centered at (79, 38) -->
-    <g stroke="#111111" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 79 58 C 79 46, 78 38, 76 24" />
-      <path d="M 78 46 C 68 42, 60 34, 52 26" />
-      <path d="M 78 40 C 88 36, 98 30, 106 22" />
-      <path d="M 66 38 C 64 30, 66 22, 68 16" />
-      <path d="M 90 34 C 96 28, 98 20, 96 14" />
-      <path d="M 79 51 C 88 50, 97 47, 104 42" />
-      <path d="M 52 26 C 46 24, 45 18, 51 18 C 55 18, 55 23, 52 26 Z" fill="#ffe6ef" />
-      <path d="M 68 16 C 63 12, 66 7, 71 10 C 74 12, 72 16, 68 16 Z" fill="#ffe6ef" />
-      <path d="M 76 24 C 72 18, 78 13, 81 18 C 83 21, 79 24, 76 24 Z" fill="#ffe6ef" />
-      <path d="M 96 14 C 94 8, 101 8, 102 13 C 102 16, 98 16, 96 14 Z" fill="#ffe6ef" />
-      <path d="M 106 22 C 110 17, 116 20, 112 25 C 110 27, 107 25, 106 22 Z" fill="#ffe6ef" />
-      <path d="M 104 42 C 109 39, 113 43, 109 46 C 106 47, 104 45, 104 42 Z" fill="#ffe6ef" />
+    <!-- Wild leafy living branch centered at (65, 38) -->
+    <g stroke="#111111" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 65 58 C 65 46, 64 38, 62 24" />
+      <path d="M 64 46 C 55 42, 48 34, 41 26" />
+      <path d="M 64 40 C 73 36, 82 30, 89 22" />
+      <path d="M 53 38 C 51 30, 53 22, 55 16" />
+      <path d="M 75 34 C 81 28, 83 20, 81 14" />
+      <path d="M 65 51 C 73 50, 81 47, 87 42" />
+      <path d="M 41 26 C 35 24, 34 18, 40 18 C 44 18, 44 23, 41 26 Z" fill="#ffe6ef" />
+      <path d="M 55 16 C 50 12, 53 7, 58 10 C 61 12, 59 16, 55 16 Z" fill="#ffe6ef" />
+      <path d="M 62 24 C 58 18, 64 13, 67 18 C 69 21, 65 24, 62 24 Z" fill="#ffe6ef" />
+      <path d="M 81 14 C 79 8, 86 8, 87 13 C 87 16, 83 16, 81 14 Z" fill="#ffe6ef" />
+      <path d="M 89 22 C 93 17, 99 20, 95 25 C 93 27, 90 25, 89 22 Z" fill="#ffe6ef" />
+      <path d="M 87 42 C 92 39, 96 43, 92 46 C 89 47, 87 45, 87 42 Z" fill="#ffe6ef" />
     </g>
-    <text x="79" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
-    <text x="79" y="89" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">(people jamming)</text>
+    <text x="65" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000"><tspan font-weight="bold">living</tspan> branch</text>
+    <text x="65" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(people jamming)</text>
 
     <!-- Arrow 1 -> 2 -->
-    <text x="178" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">checklist</text>
-    <line x1="144" y1="42" x2="214" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+    <line x1="120" y1="42" x2="154" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
 
-    <!-- Read request doc icon + reviewer stick figure centered around (262, 38) -->
-    <g stroke="#111111" stroke-width="1.25" fill="#ffe6ef" stroke-linejoin="round">
-      <path d="M 228 17 L 252 17 L 261 26 L 261 57 L 228 57 Z" />
-      <path d="M 252 17 L 252 26 L 261 26" fill="none" />
-      <line x1="234" y1="30" x2="249" y2="30" stroke-width="1" />
-      <line x1="234" y1="37" x2="255" y2="37" stroke-width="1" />
-      <line x1="234" y1="44" x2="255" y2="44" stroke-width="1" />
-      <line x1="234" y1="50" x2="247" y2="50" stroke-width="1" />
+    <!-- Ready doc with checklist boxes centered at (184, 37) -->
+    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 167 17 L 191 17 L 200 26 L 200 57 L 167 57 Z" />
+      <path d="M 191 17 L 191 26 L 200 26" fill="none" />
+      <!-- mini checkboxes + lines -->
+      <rect x="172" y="29" width="5" height="5" stroke-width="0.9" />
+      <line x1="180" y1="32" x2="194" y2="32" stroke-width="1" />
+      <rect x="172" y="38" width="5" height="5" stroke-width="0.9" />
+      <line x1="180" y1="41" x2="194" y2="41" stroke-width="1" />
+      <rect x="176" y="46" width="4.5" height="4.5" stroke-width="0.9" />
+      <line x1="183" y1="48.5" x2="194" y2="48.5" stroke-width="1" />
     </g>
-    <use href="#mini-person" transform="translate(281, 47)" />
-    <text x="256" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000000">read request</text>
-    <text x="256" y="89" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">(assigned review)</text>
+    <text x="184" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000">ready doc</text>
+    <text x="184" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(checklist)</text>
 
     <!-- Arrow 2 -> 3 -->
-    <text x="348" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#555555">✓ sign-off</text>
-    <line x1="304" y1="42" x2="394" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+    <line x1="212" y1="42" x2="250" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
+
+    <!-- Read request (doc + assigned reviewer) centered at (298, 38) -->
+    <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round">
+      <path d="M 264 21 L 284 21 L 291 28 L 291 54 L 264 54 Z" />
+      <path d="M 284 21 L 284 28 L 291 28" fill="none" />
+      <line x1="269" y1="33" x2="285" y2="33" stroke-width="1" />
+      <line x1="269" y1="40" x2="286" y2="40" stroke-width="1" />
+      <line x1="269" y1="47" x2="281" y2="47" stroke-width="1" />
+    </g>
+    <use href="#mini-person" transform="translate(310, 47)" />
+    <text x="292" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#000000">read request</text>
+    <text x="292" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">(assigned review)</text>
+
+    <!-- Arrow 3 -> 4 -->
+    <text x="366" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">✓ sign-off</text>
+    <line x1="330" y1="42" x2="402" y2="42" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow3)" />
 
     <!-- Wordbase stacked folders centered at (448, 40) -->
     <g stroke="#111111" stroke-width="1.2" fill="#ffe6ef" stroke-linejoin="round" stroke-linecap="round">
@@ -378,16 +394,25 @@ Opening to others and their proposals requires changing the social infrastructur
     <text x="145" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">prototype</text>
     <text x="145" y="233" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#333333">codebase</text>
 
-    <line x1="79" y1="156" x2="79" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-    <text x="86" y="130" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
+    <line x1="65" y1="156" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+    <text x="72" y="130" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
 
-    <!-- ROW 2 CENTER: countervailing incentives -->
-    <line x1="212" y1="158" x2="386" y2="158" stroke="#111111" stroke-width="1" stroke-dasharray="2,2" />
-    <text x="299" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#000000">countervailing incentives</text>
-    <text x="299" y="191" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#444444">solo doc sprawl  ←  jamming together</text>
-    <text x="299" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#444444">unread docs  ←  recognized review</text>
-    <text x="299" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#444444">graveyard  ←  owned execution</text>
-    <line x1="256" y1="154" x2="256" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="2,2" marker-end="url(#arrow3-muted)" />
+    <!-- ROW 2 CENTER: visual balance scale showing collaboration outweighing solo doc sprawl -->
+    <g stroke="#111111" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- fulcrum triangle -->
+      <path d="M 289 232 L 299 216 L 309 232 Z" fill="#ffe6ef" />
+      <!-- tilted balance beam (left high = outweighed, right low = heavier/stronger) -->
+      <line x1="234" y1="200" x2="364" y2="222" stroke-width="1.4" />
+      <!-- left pan: solo 1-shot AI doc (lifted up) -->
+      <rect x="228" y="177" width="16" height="20" fill="#ffe6ef" stroke="#666666" stroke-width="1" />
+      <line x1="232" y1="183" x2="240" y2="183" stroke="#666666" stroke-width="0.9" />
+      <line x1="232" y1="188" x2="240" y2="188" stroke="#666666" stroke-width="0.9" />
+      <!-- right pan: two stick figures + check (weighing it down) -->
+      <use href="#mini-person" transform="translate(346, 206) scale(0.75)" />
+      <use href="#mini-person" transform="translate(362, 208) scale(0.75)" />
+    </g>
+    <text x="236" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#666666">1-shot doc</text>
+    <text x="354" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#000000">jam + review</text>
   </svg>
   <figcaption><b>Figure 3:</b> The full living wordbase ecosystem—connecting people jamming, reviewed read requests, tickets, and code, with countervailing incentives that reward collaboration over doc sprawl.</figcaption>
 </figure>
