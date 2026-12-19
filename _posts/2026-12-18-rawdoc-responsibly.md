@@ -167,7 +167,7 @@ When a team (or an individual) jamming on the living branch decides a feature is
 - How (inevitable) changes during technical execution will be reflected.
 - Who owns which part of the execution.
 
-One can imagine that once a doc is checked into the wordbase, it kicks off a pipeline that automatically generates and assigns tickets for the features it specifies.
+One can imagine that once a doc is checked into the wordbase, there is enough information to generate and assign tickets for the features it specifies.
 
 <figure class="post-figure">
   <svg viewBox="0 0 560 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2: Stick-figure diagram showing an authoring team exchanging a tracked read request and feedback with an assigned reviewer on an adjacent feature, followed by an explicit sign-off arrow accepting the doc into the wordbase.">
