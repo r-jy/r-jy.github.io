@@ -448,9 +448,9 @@ Opening to others and their proposals requires changing the social infrastructur
       <line x1="65" y1="152" x2="65" y2="97" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
       <text x="72" y="128" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#666666">when ready</text>
 
-      <!-- Feedback loop from codebase back to living branch -->
-      <path d="M 414 196 C 315 196, 255 150, 116 96" fill="none" stroke="#555555" stroke-width="1.15" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
-      <text x="295" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">lessons &amp; next iteration</text>
+      <!-- Clean orthogonal bottom feedback arrow: codebase -> blue-sky sandbox -->
+      <line x1="414" y1="194" x2="198" y2="194" stroke="#666666" stroke-width="1.1" stroke-dasharray="3,3" marker-end="url(#arrow3-muted)" />
+      <text x="306" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#555555">lessons &amp; next ideas</text>
     </g>
   </svg>
   <figcaption><b>Figure 3:</b> Status quo doc sprawl (top) versus the living wordbase ecosystem (bottom), where people jam, review read requests, and connect docs to tickets and code.</figcaption>
