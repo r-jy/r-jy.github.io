@@ -223,6 +223,12 @@ td.post-date-col {
   padding-right: 14px;
 }
 
+.post-byline {
+  color: #555555;
+  margin-top: 2px;
+  font-size: 13px;
+}
+
 .post-excerpt {
   color: #333333;
   margin-top: 3px;

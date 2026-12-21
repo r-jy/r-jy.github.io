@@ -5,11 +5,9 @@ date: 2026-12-18
 summary: "Design doc graveyards, read requests, and borrowing the social contract of codebases for team writing."
 ---
 
-It's no secret that, along with an explosion in the amount of code generated, there is also an explosion in the generation of engineering design docs.
+It's no secret that, along with an explosion in the amount of code generated, there is also an explosion in the generation of engineering design docs. Without a layer of social and technical infrastructure around how we share docs, the incentives reward spinning up new docs far more than reviewing, maintaining, or building on existing ones. This leaves everyone sending their design docs straight to the graveyard, making it unclear which version—if any—reflects what's actually in the codebase.
 
-Worse, many teams sit on a graveyard of design docs that are hard to track and were never executed on. People think they've come up with new ideas and projects for the team (and are excited by them!), only to find they were already articulated in a design doc lying dormant somewhere.
-
-This dampens team spirit all around.
+Team spirit = dampened all around. <svg width="22" height="24" viewBox="0 0 26 28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="little sad ghost" style="display:inline-block; vertical-align:-0.28em; margin-left:3px;"><path d="M 5 24 L 5 12 A 8 8 0 0 1 21 12 L 21 24 Q 18.5 21 16 24 Q 13 21 10 24 Q 7.5 21 5 24 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.35" stroke-linejoin="round" /><circle cx="10" cy="13" r="1.15" fill="#111111" /><circle cx="16" cy="13" r="1.15" fill="#111111" /><path d="M 8.2 10.6 L 11 9.6" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" /><path d="M 17.8 10.6 L 15 9.6" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" /><path d="M 10.8 17.2 Q 13 15.2 15.2 17.2" fill="none" stroke="#111111" stroke-width="1.1" stroke-linecap="round" /></svg>
 
 <figure class="post-figure">
   <svg viewBox="0 0 560 126" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1: Status quo doc sprawl where isolated individuals prompt AI to generate cross-referencing 1-shot docs that pile into a doc graveyard, with an ambiguous link to the codebase.">
@@ -35,6 +33,14 @@ This dampens team spirit all around.
         <line x1="-12" y1="10" x2="12" y2="10" stroke="#666666" stroke-width="1" />
         <line x1="-4" y1="-1" x2="4" y2="-1" stroke="#888888" stroke-width="0.8" />
         <line x1="-3" y1="3" x2="3" y2="3" stroke="#888888" stroke-width="0.8" />
+      </g>
+      <g id="sad-ghost">
+        <path d="M -8 10 L -8 -2 A 8 8 0 0 1 8 -2 L 8 10 Q 5.5 7 3 10 Q 0 7 -3 10 Q -5.5 7 -8 10 Z" fill="#ffe6ef" stroke="#666666" stroke-width="1.25" stroke-linejoin="round" />
+        <circle cx="-3" cy="-1" r="1.1" fill="#555555" />
+        <circle cx="3" cy="-1" r="1.1" fill="#555555" />
+        <path d="M -4.8 -3.4 L -2 -4.4" fill="none" stroke="#555555" stroke-width="0.95" stroke-linecap="round" />
+        <path d="M 4.8 -3.4 L 2 -4.4" fill="none" stroke="#555555" stroke-width="0.95" stroke-linecap="round" />
+        <path d="M -2.2 3.2 Q 0 1.2 2.2 3.2" fill="none" stroke="#555555" stroke-width="1" stroke-linecap="round" />
       </g>
     </defs>
 
@@ -72,7 +78,9 @@ This dampens team spirit all around.
     <!-- Dashed arrow drifting into graveyard -->
     <line x1="248" y1="58" x2="310" y2="58" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow1-muted)" />
 
-    <!-- Graveyard -->
+    <!-- Graveyard + hovering sad ghosts -->
+    <use href="#sad-ghost" transform="translate(340, 31) rotate(-6) scale(0.72)" />
+    <use href="#sad-ghost" transform="translate(375, 25) rotate(6) scale(0.8)" />
     <use href="#tombstone" transform="translate(332, 60)" />
     <use href="#tombstone" transform="translate(358, 66)" />
     <use href="#tombstone" transform="translate(384, 60)" />
@@ -97,12 +105,12 @@ This dampens team spirit all around.
 
 Design doc graveyards happen when there isn't a social contract that:
 
-- Design docs are actually reviewed—meaning someone is responsible for reviewing them and valued for doing so.
+- Design docs are actually reviewed—meaning someone is responsible for reviewing them on a set timeline and valued for doing so.
 - Authors execute on what's in their design doc, with clear ownership over portions of the articulated design.
 
-Without that shared norm, instead of reviewing or contributing to an existing doc, new docs are generated—multiplying the graveyard rather than moving a shared plan forward.
+Without that shared norm, design docs turn into a quiet land grab: once someone releases a doc, the incentives favor planting a flag with a new doc of your own based on it rather than reviewing or contributing to the existing one. Even when the codebase isn't there to execute on them yet, the graveyard keeps growing.
 
-Here's one proposal for lifting spirits: living documents that comprise a "wordbase."
+Here's one proposal for lifting spirits <svg width="24" height="24" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="little happy ghost" style="display:inline-block; vertical-align:-0.28em; margin:0 2px;"><path d="M 6 23 L 6 11 A 8 8 0 0 1 22 11 L 22 23 Q 19.5 20 17 23 Q 14 20 11 23 Q 8.5 20 6 23 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.35" stroke-linejoin="round" /><path d="M 6 14 Q 2.5 12.5 3.5 9.5" fill="none" stroke="#111111" stroke-width="1.25" stroke-linecap="round" /><path d="M 22 14 Q 25.5 12.5 24.5 9.5" fill="none" stroke="#111111" stroke-width="1.25" stroke-linecap="round" /><path d="M 9.3 12 Q 10.8 10 12.3 12" fill="none" stroke="#111111" stroke-width="1.15" stroke-linecap="round" /><path d="M 15.7 12 Q 17.2 10 18.7 12" fill="none" stroke="#111111" stroke-width="1.15" stroke-linecap="round" /><path d="M 11.4 14.8 Q 14 17.3 16.6 14.8" fill="none" stroke="#111111" stroke-width="1.15" stroke-linecap="round" /></svg>: living documents that comprise a "wordbase."
 
 ## from living branch to wordbase
 
@@ -111,7 +119,7 @@ In a codebase, a pull request is valued for how isolated the changes are, how we
 Similarly, a wordbase would comprise words, documents, or folders of documents, updated through read requests—with, you guessed it, an assigned reviewer. Assigned doc reviewers are already in place in plenty of teams, of course, but here the review acts as a real barrier to entry into the wordbase. Just like code in pull requests, docs in read requests would also be valued for:
 
 - **Isolation**: how cleanly scoped the proposed changes are.
-- **Context**: how well they are situated within the broader system of projects—and how well they build on existing work rather than reinventing it.
+- **Context**: how well they are situated within the broader system of projects—building on existing work rather than reinventing it, and crediting earlier contributors as authors when the core functionality builds on work already in the wordbase or codebase.
 
 Whereas code changes start on a local branch, the documents that get "checked in" to a wordbase should come from a **living** branch built for team collaboration.
 
@@ -343,9 +351,7 @@ Of course, there is a time and place for documents meant for thinking through bl
 
 ## rawdoccing responsibly
 
-Finally, this is no holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. When we spend all day talking to AI, it's easy to lose the capacity to speak to or listen to others.
-
-Opening to others and their proposals requires changing the social infrastructure around how we write. One way to do that? Supporting living wordbases and rawdoccing responsibly.
+Finally, this is no holier-than-thou moment. I have sent my fair share of one-shot AI-generated design docs. When we spend all day talking to AI, it's easy to lose the capacity to speak to or listen to others. Opening to others and their proposals requires changing the social infrastructure around how we write. One way to do that? Supporting living wordbases and rawdoccing responsibly.
 
 <figure class="post-figure">
   <svg viewBox="0 0 560 254" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4: The living wordbase ecosystem where people hold hands and jam on a living branch, submit a checked ready doc for assigned review, check it into the wordbase, generate owned tickets into the codebase, and loop user testing back to new ideas.">

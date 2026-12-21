@@ -18,6 +18,9 @@ title: blog
       {% else %}
       <a href="{{ post.url | relative_url }}"><span class="bibtitle">{{ post.title }}</span></a>
       {% endif %}
+      {% if post.subtitle %}
+      <div class="post-byline">{{ post.subtitle }}</div>
+      {% endif %}
       {% if post.summary %}
       <div class="post-excerpt">{{ post.summary }}</div>
       {% endif %}
