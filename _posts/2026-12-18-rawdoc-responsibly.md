@@ -7,7 +7,7 @@ summary: "Design doc graveyards, read requests, and borrowing the social contrac
 
 It's no secret that, along with an explosion in the amount of code generated, there is also an explosion in the generation of engineering design docs. Without a layer of social and technical infrastructure around how we share docs, the incentives reward spinning up new docs far more than reviewing, maintaining, or building on existing ones. This leaves everyone sending their design docs straight to the graveyard, making it unclear which version—if any—reflects what's actually in the codebase.
 
-Team spirit = dampened all around. <svg width="22" height="24" viewBox="0 0 26 28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="little sad ghost" style="display:inline-block; vertical-align:-0.28em; margin-left:3px;"><path d="M 5 24 L 5 12 A 8 8 0 0 1 21 12 L 21 24 Q 18.5 21 16 24 Q 13 21 10 24 Q 7.5 21 5 24 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.35" stroke-linejoin="round" /><circle cx="10" cy="13" r="1.15" fill="#111111" /><circle cx="16" cy="13" r="1.15" fill="#111111" /><path d="M 8.2 10.6 L 11 9.6" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" /><path d="M 17.8 10.6 L 15 9.6" fill="none" stroke="#111111" stroke-width="1" stroke-linecap="round" /><path d="M 10.8 17.2 Q 13 15.2 15.2 17.2" fill="none" stroke="#111111" stroke-width="1.1" stroke-linecap="round" /></svg>
+Team spirit = dampened all around.
 
 <figure class="post-figure">
   <svg viewBox="0 0 560 126" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1: Status quo doc sprawl where isolated individuals prompt AI to generate cross-referencing 1-shot docs that pile into a doc graveyard, with an ambiguous link to the codebase.">
@@ -33,14 +33,6 @@ Team spirit = dampened all around. <svg width="22" height="24" viewBox="0 0 26 2
         <line x1="-12" y1="10" x2="12" y2="10" stroke="#666666" stroke-width="1" />
         <line x1="-4" y1="-1" x2="4" y2="-1" stroke="#888888" stroke-width="0.8" />
         <line x1="-3" y1="3" x2="3" y2="3" stroke="#888888" stroke-width="0.8" />
-      </g>
-      <g id="sad-ghost">
-        <path d="M -8 10 L -8 -2 A 8 8 0 0 1 8 -2 L 8 10 Q 5.5 7 3 10 Q 0 7 -3 10 Q -5.5 7 -8 10 Z" fill="#ffe6ef" stroke="#666666" stroke-width="1.25" stroke-linejoin="round" />
-        <circle cx="-3" cy="-1" r="1.1" fill="#555555" />
-        <circle cx="3" cy="-1" r="1.1" fill="#555555" />
-        <path d="M -4.8 -3.4 L -2 -4.4" fill="none" stroke="#555555" stroke-width="0.95" stroke-linecap="round" />
-        <path d="M 4.8 -3.4 L 2 -4.4" fill="none" stroke="#555555" stroke-width="0.95" stroke-linecap="round" />
-        <path d="M -2.2 3.2 Q 0 1.2 2.2 3.2" fill="none" stroke="#555555" stroke-width="1" stroke-linecap="round" />
       </g>
     </defs>
 
@@ -78,9 +70,7 @@ Team spirit = dampened all around. <svg width="22" height="24" viewBox="0 0 26 2
     <!-- Dashed arrow drifting into graveyard -->
     <line x1="248" y1="58" x2="310" y2="58" stroke="#888888" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrow1-muted)" />
 
-    <!-- Graveyard + hovering sad ghosts -->
-    <use href="#sad-ghost" transform="translate(340, 31) rotate(-6) scale(0.72)" />
-    <use href="#sad-ghost" transform="translate(375, 25) rotate(6) scale(0.8)" />
+    <!-- Graveyard -->
     <use href="#tombstone" transform="translate(332, 60)" />
     <use href="#tombstone" transform="translate(358, 66)" />
     <use href="#tombstone" transform="translate(384, 60)" />
@@ -110,7 +100,7 @@ Design doc graveyards happen when there isn't a social contract that:
 
 Without that shared norm, design docs turn into a quiet land grab: once someone releases a doc, the incentives favor planting a flag with a new doc of your own based on it rather than reviewing or contributing to the existing one. Even when the codebase isn't there to execute on them yet, the graveyard keeps growing.
 
-Here's one proposal for lifting spirits <svg width="24" height="24" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="little happy ghost" style="display:inline-block; vertical-align:-0.28em; margin:0 2px;"><path d="M 6 23 L 6 11 A 8 8 0 0 1 22 11 L 22 23 Q 19.5 20 17 23 Q 14 20 11 23 Q 8.5 20 6 23 Z" fill="#ffe6ef" stroke="#111111" stroke-width="1.35" stroke-linejoin="round" /><path d="M 6 14 Q 2.5 12.5 3.5 9.5" fill="none" stroke="#111111" stroke-width="1.25" stroke-linecap="round" /><path d="M 22 14 Q 25.5 12.5 24.5 9.5" fill="none" stroke="#111111" stroke-width="1.25" stroke-linecap="round" /><path d="M 9.3 12 Q 10.8 10 12.3 12" fill="none" stroke="#111111" stroke-width="1.15" stroke-linecap="round" /><path d="M 15.7 12 Q 17.2 10 18.7 12" fill="none" stroke="#111111" stroke-width="1.15" stroke-linecap="round" /><path d="M 11.4 14.8 Q 14 17.3 16.6 14.8" fill="none" stroke="#111111" stroke-width="1.15" stroke-linecap="round" /></svg>: living documents that comprise a "wordbase."
+Here's one proposal for lifting spirits: living documents that comprise a "wordbase."
 
 ## from living branch to wordbase
 
