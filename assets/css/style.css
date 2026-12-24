@@ -230,7 +230,6 @@ td.post-date-col {
   color: #555555;
   margin-top: 2px;
   font-size: 13px;
-  text-transform: lowercase;
 }
 
 .post-excerpt {
@@ -256,8 +255,10 @@ td.post-date-col {
   font-size: 13px;
 }
 
-.post-header h1,
-.post-subtitle,
+.post-header h1 {
+  text-transform: none;
+}
+
 .post-content h2,
 .post-content h3 {
   text-transform: lowercase;

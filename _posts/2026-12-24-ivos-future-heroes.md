@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "the future of technical ai governance: frontier labs as independent overseers?"
+title: "The Future of Technical AI Governance: Frontier Labs as Independent Overseers?"
 date: 2026-12-24
 subtitle: 'with <a href="https://inyoungcheong.github.io">Inyoung Cheong</a>'
 summary: "On California's SB 813, Independent Verification Organizations, AI insurance, and frontier-lab mutuals."

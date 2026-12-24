@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "rawdoc responsibly: the case for a living wordbase"
+title: "Rawdoc Responsibly: The Case for a Living Wordbase"
 date: 2026-12-18
 summary: "Design doc graveyards, read requests, and borrowing the social contract of codebases for team writing."
 ---
