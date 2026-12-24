@@ -322,7 +322,7 @@ All the way back in April 2025, SB 813's author, Senator Jerry McNerney, had alr
 
 We do not dispute that legislation like SB 813 can, in the end, support meaningful AI oversight. What we do aim to highlight is that: while there is not once that the bill mentions insurance, an emerging AI insurance industry may nonetheless be operating outside of the bill's legislative text—sketching a line connecting mechanisms for independent oversight back to AI labs themselves.
 
-A key premise for delegating oversight to external actors is information asymmetry, especially technical information asymmetry. Technical expertise and properties of the model are indeed important and perhaps ever more so. But what do we risk losing under a paradigm of AI governance focused on technical expertise and model properties alone?
+A key premise for delegating oversight to external actors is information asymmetry, especially technical information asymmetry. Technical expertise and properties of AI models are indeed important and perhaps ever more so. But what do we risk losing under a paradigm of AI governance focused on technical expertise and model properties alone?
 
 There is hardly a dearth of information that public actors have, or of oversight they can exercise regarding societal AI risks that may not require special technical access: such as risks related to market power and concentration, or risks that come from public information.
 
