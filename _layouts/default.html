@@ -14,10 +14,11 @@
 </head>
 <body>
   <div class="page">
+    {% unless page.url == '/' or page.url == '/index.html' %}
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} class="active"{% endif %}>home</a>
-      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog' %} class="active"{% endif %}>blog</a>
+      <a href="{{ '/' | relative_url }}">&larr; home</a>
     </nav>
+    {% endunless %}
 
     <main>
       {{ content }}
